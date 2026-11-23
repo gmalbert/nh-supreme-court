@@ -172,7 +172,7 @@
     "word_count": 455,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:48.720242",
+    "parse_timestamp": "2026-11-23T22:38:43.239717",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -260,7 +260,7 @@
     "word_count": 1343,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:48.895171",
+    "parse_timestamp": "2026-11-23T22:38:43.459760",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -349,105 +349,7 @@
     "word_count": 1367,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:49.117145",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2025-0397",
-    "source_file_key": "2025-0397",
-    "docket_numbers": [
-      "2025-0397"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "V.P. v. N.S.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2026-01/20250397.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250397.pdf",
-    "date_argued": null,
-    "date_issued": "2025-12-22",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Forrest",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "property",
-      "contract",
-      "domestic_violence",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 173-B:5",
-      "RSA 173",
-      "RSA 173-B:1, I",
-      "RSA 173-B:5, I",
-      "RSA 634:1",
-      "RSA 634:2",
-      "RSA 173-B:3, VI",
-      "RSA 634:2, I"
-    ],
-    "rsa_primary": "RSA 173-B:5",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1093,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:49.283849",
+    "parse_timestamp": "2026-11-23T22:38:43.691639",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -545,7 +447,105 @@
     "word_count": 1179,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:49.460078",
+    "parse_timestamp": "2026-11-23T22:38:43.882850",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2025-0397",
+    "source_file_key": "2025-0397",
+    "docket_numbers": [
+      "2025-0397"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "V.P. v. N.S.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2026-01/20250397.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250397.pdf",
+    "date_argued": null,
+    "date_issued": "2025-12-22",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Forrest",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "property",
+      "contract",
+      "domestic_violence",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 173-B:5",
+      "RSA 173",
+      "RSA 173-B:1, I",
+      "RSA 173-B:5, I",
+      "RSA 634:1",
+      "RSA 634:2",
+      "RSA 173-B:3, VI",
+      "RSA 634:2, I"
+    ],
+    "rsa_primary": "RSA 173-B:5",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1093,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:44.063267",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -640,7 +640,7 @@
     "word_count": 1248,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:49.647600",
+    "parse_timestamp": "2026-11-23T22:38:44.230373",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -730,7 +730,7 @@
     "word_count": 1343,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:49.817165",
+    "parse_timestamp": "2026-11-23T22:38:44.449379",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -819,7 +819,7 @@
     "word_count": 1428,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.027795",
+    "parse_timestamp": "2026-11-23T22:38:44.662585",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -915,7 +915,7 @@
     "word_count": 1372,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.218798",
+    "parse_timestamp": "2026-11-23T22:38:44.868386",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -998,7 +998,273 @@
     "word_count": 361,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.271848",
+    "parse_timestamp": "2026-11-23T22:38:44.924154",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0714",
+    "source_file_key": "2024-0714",
+    "docket_numbers": [
+      "2024-0714"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "In the Matter of Genevieve Pimentel and Rui Pimentel",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240714.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240714.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-24",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Zaino, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Zaino",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 6,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
+      "civil_procedure",
+      "property",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 458:6",
+      "RSA 459:1",
+      "RSA 2",
+      "RSA 458:16-a, II"
+    ],
+    "rsa_primary": "RSA 458:6",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1418,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:45.139849",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0323",
+    "source_file_key": "2024-0323",
+    "docket_numbers": [
+      "2024-0323"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "In the Matter of Neuza Silva and Luciano Silva",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240323.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240323.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-24",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Cooper, R., approved by Joseph, J.), following a",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Cooper, R., approved by Joseph",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 3,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1116,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:45.324484",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0701",
+    "source_file_key": "2024-0701",
+    "docket_numbers": [
+      "2024-0701"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "In the Matter of Anthony Lee and Jade Lee",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240701.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240701.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-24",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Paine, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Paine",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 3,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
+      "statutory_interpretation",
+      "property",
+      "tax"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 845,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:45.443994",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1087,7 +1353,7 @@
     "word_count": 1273,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.458983",
+    "parse_timestamp": "2026-11-23T22:38:45.649361",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1185,29 +1451,29 @@
     "word_count": 807,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.596401",
+    "parse_timestamp": "2026-11-23T22:38:45.795879",
     "parse_confidence": 0.8,
     "manual_override": false
   },
   {
-    "case_number": "2024-0714",
-    "source_file_key": "2024-0714",
+    "case_number": "2024-0327",
+    "source_file_key": "2024-0327",
     "docket_numbers": [
-      "2024-0714"
+      "2024-0327"
     ],
     "citation": null,
     "citation_year": null,
     "citation_seq": null,
-    "case_name": "In the Matter of Genevieve Pimentel and Rui Pimentel",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240714.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240714.pdf",
+    "case_name": "In the Matter of Laurie Bondaz and Jean-Pierre Bondaz",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-11/20240327.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240327.pdf",
     "date_argued": null,
-    "date_issued": "2025-11-24",
+    "date_issued": "2025-11-21",
     "days_to_decision": null,
     "term_year": 2025,
-    "lower_court": "Circuit Court (Zaino, J.)",
+    "lower_court": "Circuit Court (Garner, J.)",
     "lower_court_type": "circuit_court",
-    "lower_court_judge": "Zaino",
+    "lower_court_judge": "Garner",
     "case_type": "family/domestic",
     "appeal_type": "standard",
     "outcome": null,
@@ -1260,64 +1526,242 @@
     "has_dissent": false,
     "has_separate_concurrence": false,
     "topics": [
+      "administrative_law",
       "family_law",
-      "civil_procedure",
+      "property",
+      "employment"
+    ],
+    "rsa_citations": [
+      "RSA 458:19-a",
+      "RSA 458:19-a, II"
+    ],
+    "rsa_primary": "RSA 458:19-a",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1398,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:46.024217",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2025-0290",
+    "source_file_key": "2025-0290",
+    "docket_numbers": [
+      "2025-0290"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "H.T. v. D.D.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250290.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250290.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-21",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Clouatre",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "domestic_violence"
+    ],
+    "rsa_citations": [
+      "RSA 633:3-a",
+      "RSA 633:3-a, I"
+    ],
+    "rsa_primary": "RSA 633:3-a",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 790,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:46.132848",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0631",
+    "source_file_key": "2024-0631",
+    "docket_numbers": [
+      "2024-0631"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "In the Matter of Danielle Morello and Jesse Morello",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240631.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240631.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-21",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Gorman, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Gorman",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
       "property",
       "tax"
     ],
     "rsa_citations": [
-      "RSA 458:6",
-      "RSA 459:1",
-      "RSA 2",
+      "RSA 458:19-a",
+      "RSA 458:16-a, V",
       "RSA 458:16-a, II"
     ],
-    "rsa_primary": "RSA 458:6",
+    "rsa_primary": "RSA 458:19-a",
     "involves_statutory_interpretation": false,
     "standard_of_review": [],
     "summary_paragraph": "",
-    "word_count": 1418,
+    "word_count": 1223,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.787406",
+    "parse_timestamp": "2026-11-23T22:38:46.335068",
     "parse_confidence": 0.8,
     "manual_override": false
   },
   {
-    "case_number": "2024-0323",
-    "source_file_key": "2024-0323",
+    "case_number": "2025-0146",
+    "source_file_key": "2025-0146",
     "docket_numbers": [
-      "2024-0323"
+      "2025-0146"
     ],
     "citation": null,
     "citation_year": null,
     "citation_seq": null,
-    "case_name": "In the Matter of Neuza Silva and Luciano Silva",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240323.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240323.pdf",
+    "case_name": "Leonard J. Lapadula, III v. New Hampshire Employment Security",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250146.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250146.pdf",
     "date_argued": null,
-    "date_issued": "2025-11-24",
+    "date_issued": "2025-11-21",
     "days_to_decision": null,
     "term_year": 2025,
-    "lower_court": "Circuit Court (Cooper, R., approved by Joseph, J.), following a",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Cooper, R., approved by Joseph",
-    "case_type": "family/domestic",
+    "lower_court": "Superior Court (Honigberg, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Honigberg",
+    "case_type": "civil",
     "appeal_type": "standard",
-    "outcome": "affirmed",
+    "outcome": "dismissed",
     "author": "per_curiam",
     "author_display": "Per Curiam",
     "votes": {
       "macdonald": {
         "display_name": "MacDonald, C.J.",
         "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
       },
       "donovan": {
         "display_name": "Donovan, J.",
         "role": "associate_justice",
         "vote": "majority",
-        "note": "Donovan, Countway, and Gould, JJ., concurred."
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
       },
       "hantz_marconi": {
         "display_name": "Hantz Marconi, J.",
@@ -1329,13 +1773,13 @@
         "display_name": "Countway, J.",
         "role": "associate_justice",
         "vote": "majority",
-        "note": "Donovan, Countway, and Gould, JJ., concurred."
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
       },
       "gould": {
         "display_name": "Gould, J.",
         "role": "associate_justice",
         "vote": "majority",
-        "note": "Donovan, Countway, and Gould, JJ., concurred."
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
       },
       "will": {
         "display_name": "Will, J.",
@@ -1344,114 +1788,27 @@
         "note": null
       }
     },
-    "majority": 3,
+    "majority": 4,
     "dissent": 0,
     "concur_separate": 0,
-    "not_participating": 3,
-    "vote_string": "3-0",
+    "not_participating": 2,
+    "vote_string": "4-0",
     "is_unanimous": true,
     "has_dissent": false,
     "has_separate_concurrence": false,
     "topics": [
-      "family_law"
+      "employment",
+      "contract"
     ],
     "rsa_citations": [],
     "rsa_primary": null,
     "involves_statutory_interpretation": false,
     "standard_of_review": [],
     "summary_paragraph": "",
-    "word_count": 1116,
+    "word_count": 235,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:50.930320",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0701",
-    "source_file_key": "2024-0701",
-    "docket_numbers": [
-      "2024-0701"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "In the Matter of Anthony Lee and Jade Lee",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240701.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240701.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-24",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court (Paine, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Paine",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 3,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 3,
-    "vote_string": "3-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "family_law",
-      "statutory_interpretation",
-      "property",
-      "tax"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 845,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.080775",
+    "parse_timestamp": "2026-11-23T22:38:46.378760",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1543,7 +1900,7 @@
     "word_count": 1372,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.276280",
+    "parse_timestamp": "2026-11-23T22:38:46.593492",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1644,7 +2001,7 @@
     "word_count": 1501,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.484899",
+    "parse_timestamp": "2026-11-23T22:38:46.822068",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1732,364 +2089,7 @@
     "word_count": 736,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.582720",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0327",
-    "source_file_key": "2024-0327",
-    "docket_numbers": [
-      "2024-0327"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "In the Matter of Laurie Bondaz and Jean-Pierre Bondaz",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-11/20240327.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240327.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-21",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court (Garner, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Garner",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 6,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "administrative_law",
-      "family_law",
-      "property",
-      "employment"
-    ],
-    "rsa_citations": [
-      "RSA 458:19-a",
-      "RSA 458:19-a, II"
-    ],
-    "rsa_primary": "RSA 458:19-a",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1398,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.808276",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2025-0290",
-    "source_file_key": "2025-0290",
-    "docket_numbers": [
-      "2025-0290"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "H.T. v. D.D.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250290.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250290.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-21",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Clouatre",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "domestic_violence"
-    ],
-    "rsa_citations": [
-      "RSA 633:3-a",
-      "RSA 633:3-a, I"
-    ],
-    "rsa_primary": "RSA 633:3-a",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 790,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:51.939773",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0631",
-    "source_file_key": "2024-0631",
-    "docket_numbers": [
-      "2024-0631"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "In the Matter of Danielle Morello and Jesse Morello",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20240631.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240631.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-21",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court (Gorman, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Gorman",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "family_law",
-      "property",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 458:19-a",
-      "RSA 458:16-a, V",
-      "RSA 458:16-a, II"
-    ],
-    "rsa_primary": "RSA 458:19-a",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1223,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.090239",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2025-0146",
-    "source_file_key": "2025-0146",
-    "docket_numbers": [
-      "2025-0146"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Leonard J. Lapadula, III v. New Hampshire Employment Security",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250146.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250146.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-21",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Honigberg, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Honigberg",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "dismissed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "employment",
-      "contract"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 235,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.131212",
+    "parse_timestamp": "2026-11-23T22:38:46.925890",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2186,7 +2186,7 @@
     "word_count": 1375,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.334630",
+    "parse_timestamp": "2026-11-23T22:38:47.144642",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2272,7 +2272,95 @@
     "word_count": 362,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.419109",
+    "parse_timestamp": "2026-11-23T22:38:47.200009",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2025-0339",
+    "source_file_key": "2025-0339",
+    "docket_numbers": [
+      "2025-0339"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "P.L. v. R.S.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250339.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250339.pdf",
+    "date_argued": null,
+    "date_issued": "2025-11-13",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Greenhalgh",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "vacated",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
+      },
+      "will": {
+        "display_name": "Will, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "domestic_violence"
+    ],
+    "rsa_citations": [
+      "RSA 633:3-a, III"
+    ],
+    "rsa_primary": "RSA 633:3-a, III",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 473,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:38:47.307789",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2364,95 +2452,7 @@
     "word_count": 731,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.512159",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2025-0339",
-    "source_file_key": "2025-0339",
-    "docket_numbers": [
-      "2025-0339"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "P.L. v. R.S.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-12/20250339.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20250339.pdf",
-    "date_argued": null,
-    "date_issued": "2025-11-13",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Greenhalgh",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "vacated",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Donovan, Countway, and Gould, JJ., concurred."
-      },
-      "will": {
-        "display_name": "Will, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "domestic_violence"
-    ],
-    "rsa_citations": [
-      "RSA 633:3-a, III"
-    ],
-    "rsa_primary": "RSA 633:3-a, III",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 473,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.580244",
+    "parse_timestamp": "2026-11-23T22:38:47.404761",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2543,7 +2543,7 @@
     "word_count": 1146,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.760247",
+    "parse_timestamp": "2026-11-23T22:38:47.589629",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2628,7 +2628,7 @@
     "word_count": 1056,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.926870",
+    "parse_timestamp": "2026-11-23T22:38:47.764324",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2720,7 +2720,7 @@
     "word_count": 400,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:52.985692",
+    "parse_timestamp": "2026-11-23T22:38:47.824973",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2810,7 +2810,7 @@
     "word_count": 468,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.055060",
+    "parse_timestamp": "2026-11-23T22:38:47.897198",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2908,7 +2908,7 @@
     "word_count": 1185,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.241884",
+    "parse_timestamp": "2026-11-23T22:38:48.094543",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2996,7 +2996,7 @@
     "word_count": 1468,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.452842",
+    "parse_timestamp": "2026-11-23T22:38:48.313260",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3085,7 +3085,7 @@
     "word_count": 959,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.610502",
+    "parse_timestamp": "2026-11-23T22:38:48.443381",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3168,7 +3168,7 @@
     "word_count": 898,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.733178",
+    "parse_timestamp": "2026-11-23T22:38:48.620662",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3253,7 +3253,7 @@
     "word_count": 726,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.863991",
+    "parse_timestamp": "2026-11-23T22:38:48.751093",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3346,7 +3346,7 @@
     "word_count": 983,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:53.995463",
+    "parse_timestamp": "2026-11-23T22:38:48.888765",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3431,7 +3431,7 @@
     "word_count": 209,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.031324",
+    "parse_timestamp": "2026-11-23T22:38:48.925824",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3514,7 +3514,7 @@
     "word_count": 225,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.106213",
+    "parse_timestamp": "2026-11-23T22:38:48.966001",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3604,7 +3604,7 @@
     "word_count": 469,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.174232",
+    "parse_timestamp": "2026-11-23T22:38:49.077922",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3691,7 +3691,7 @@
     "word_count": 480,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.246515",
+    "parse_timestamp": "2026-11-23T22:38:49.151830",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3786,7 +3786,7 @@
     "word_count": 1389,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.467768",
+    "parse_timestamp": "2026-11-23T22:38:49.381879",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3876,7 +3876,7 @@
     "word_count": 1208,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.668228",
+    "parse_timestamp": "2026-11-23T22:38:49.596423",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3968,7 +3968,7 @@
     "word_count": 1167,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.848525",
+    "parse_timestamp": "2026-11-23T22:38:49.751248",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4055,7 +4055,7 @@
     "word_count": 525,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:54.924734",
+    "parse_timestamp": "2026-11-23T22:38:49.868856",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4146,7 +4146,7 @@
     "word_count": 1208,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.139047",
+    "parse_timestamp": "2026-11-23T22:38:50.084279",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4239,7 +4239,7 @@
     "word_count": 1455,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.345019",
+    "parse_timestamp": "2026-11-23T22:38:50.271331",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4330,7 +4330,7 @@
     "word_count": 1086,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.479840",
+    "parse_timestamp": "2026-11-23T22:38:50.455486",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4413,7 +4413,7 @@
     "word_count": 386,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.574376",
+    "parse_timestamp": "2026-11-23T22:38:50.517436",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4509,7 +4509,7 @@
     "word_count": 1262,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.760685",
+    "parse_timestamp": "2026-11-23T22:38:50.747250",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4596,7 +4596,7 @@
     "word_count": 1048,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.923631",
+    "parse_timestamp": "2026-11-23T22:38:50.919415",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4679,7 +4679,7 @@
     "word_count": 187,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:55.961145",
+    "parse_timestamp": "2026-11-23T22:38:50.958771",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4772,7 +4772,7 @@
     "word_count": 1396,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.152651",
+    "parse_timestamp": "2026-11-23T22:38:51.166593",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4862,7 +4862,7 @@
     "word_count": 1264,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.340961",
+    "parse_timestamp": "2026-11-23T22:38:51.373120",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4951,7 +4951,7 @@
     "word_count": 250,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.387651",
+    "parse_timestamp": "2026-11-23T22:38:51.422074",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5041,7 +5041,7 @@
     "word_count": 647,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.489463",
+    "parse_timestamp": "2026-11-23T22:38:51.529149",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5124,7 +5124,7 @@
     "word_count": 211,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.556410",
+    "parse_timestamp": "2026-11-23T22:38:51.565994",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5219,7 +5219,7 @@
     "word_count": 1533,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.733095",
+    "parse_timestamp": "2026-11-23T22:38:51.797627",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5311,7 +5311,7 @@
     "word_count": 925,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:56.881433",
+    "parse_timestamp": "2026-11-23T22:38:51.959552",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5409,7 +5409,7 @@
     "word_count": 1253,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.067709",
+    "parse_timestamp": "2026-11-23T22:38:52.161412",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5502,7 +5502,7 @@
     "word_count": 1257,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.255780",
+    "parse_timestamp": "2026-11-23T22:38:52.370100",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5592,7 +5592,7 @@
     "word_count": 1091,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.396657",
+    "parse_timestamp": "2026-11-23T22:38:52.519513",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5680,7 +5680,7 @@
     "word_count": 989,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.554925",
+    "parse_timestamp": "2026-11-23T22:38:52.704129",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5767,7 +5767,7 @@
     "word_count": 375,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.612201",
+    "parse_timestamp": "2026-11-23T22:38:52.764237",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5857,7 +5857,7 @@
     "word_count": 1180,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.786244",
+    "parse_timestamp": "2026-11-23T22:38:52.959045",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5945,7 +5945,7 @@
     "word_count": 657,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:57.871622",
+    "parse_timestamp": "2026-11-23T22:38:53.049242",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6032,7 +6032,7 @@
     "word_count": 1179,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.047420",
+    "parse_timestamp": "2026-11-23T22:38:53.245214",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6120,7 +6120,7 @@
     "word_count": 252,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.088152",
+    "parse_timestamp": "2026-11-23T22:38:53.288050",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6211,7 +6211,7 @@
     "word_count": 674,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.202326",
+    "parse_timestamp": "2026-11-23T22:38:53.418757",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6299,7 +6299,7 @@
     "word_count": 549,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.281230",
+    "parse_timestamp": "2026-11-23T22:38:53.502213",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6385,7 +6385,7 @@
     "word_count": 852,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.417942",
+    "parse_timestamp": "2026-11-23T22:38:53.653619",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6474,7 +6474,7 @@
     "word_count": 401,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.485474",
+    "parse_timestamp": "2026-11-23T22:38:53.724528",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6562,7 +6562,7 @@
     "word_count": 195,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.523078",
+    "parse_timestamp": "2026-11-23T22:38:53.763581",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6652,7 +6652,7 @@
     "word_count": 1373,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.721486",
+    "parse_timestamp": "2026-11-23T22:38:53.981307",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6737,7 +6737,7 @@
     "word_count": 198,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.759200",
+    "parse_timestamp": "2026-11-23T22:38:54.020992",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6824,7 +6824,7 @@
     "word_count": 338,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.810923",
+    "parse_timestamp": "2026-11-23T22:38:54.075546",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6911,7 +6911,7 @@
     "word_count": 385,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:58.900046",
+    "parse_timestamp": "2026-11-23T22:38:54.177748",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7013,7 +7013,7 @@
     "word_count": 1032,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:59.052747",
+    "parse_timestamp": "2026-11-23T22:38:54.338764",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7101,7 +7101,7 @@
     "word_count": 1288,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:59.244014",
+    "parse_timestamp": "2026-11-23T22:38:54.553570",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7191,7 +7191,7 @@
     "word_count": 1345,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:59.469719",
+    "parse_timestamp": "2026-11-23T22:38:54.801897",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7293,7 +7293,7 @@
     "word_count": 1416,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:59.668061",
+    "parse_timestamp": "2026-11-23T22:38:55.024304",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7383,7 +7383,7 @@
     "word_count": 1320,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:57:59.852714",
+    "parse_timestamp": "2026-11-23T22:38:55.228972",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7475,7 +7475,7 @@
     "word_count": 1248,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.011793",
+    "parse_timestamp": "2026-11-23T22:38:55.398111",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7564,7 +7564,7 @@
     "word_count": 1321,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.217143",
+    "parse_timestamp": "2026-11-23T22:38:55.626012",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7655,7 +7655,7 @@
     "word_count": 865,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.351049",
+    "parse_timestamp": "2026-11-23T22:38:55.775953",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7748,7 +7748,7 @@
     "word_count": 680,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.442270",
+    "parse_timestamp": "2026-11-23T22:38:55.873628",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7840,7 +7840,7 @@
     "word_count": 1368,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.678172",
+    "parse_timestamp": "2026-11-23T22:38:56.133381",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7936,7 +7936,7 @@
     "word_count": 1399,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:00.884538",
+    "parse_timestamp": "2026-11-23T22:38:56.363471",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8026,7 +8026,7 @@
     "word_count": 1448,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.084709",
+    "parse_timestamp": "2026-11-23T22:38:56.586323",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8119,7 +8119,7 @@
     "word_count": 616,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.168710",
+    "parse_timestamp": "2026-11-23T22:38:56.675599",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8208,7 +8208,7 @@
     "word_count": 654,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.291836",
+    "parse_timestamp": "2026-11-23T22:38:56.817984",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8297,7 +8297,7 @@
     "word_count": 996,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.448059",
+    "parse_timestamp": "2026-11-23T22:38:56.982663",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8380,7 +8380,7 @@
     "word_count": 290,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.521589",
+    "parse_timestamp": "2026-11-23T22:38:57.069744",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8468,7 +8468,7 @@
     "word_count": 601,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.619568",
+    "parse_timestamp": "2026-11-23T22:38:57.172923",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8561,7 +8561,7 @@
     "word_count": 824,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.769100",
+    "parse_timestamp": "2026-11-23T22:38:57.341743",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8653,7 +8653,7 @@
     "word_count": 910,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:01.911194",
+    "parse_timestamp": "2026-11-23T22:38:57.491074",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8742,7 +8742,7 @@
     "word_count": 557,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.025241",
+    "parse_timestamp": "2026-11-23T22:38:57.576866",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8827,7 +8827,7 @@
     "word_count": 392,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.092886",
+    "parse_timestamp": "2026-11-23T22:38:57.693809",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8922,7 +8922,7 @@
     "word_count": 451,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.168484",
+    "parse_timestamp": "2026-11-23T22:38:57.774420",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9015,7 +9015,7 @@
     "word_count": 681,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.290638",
+    "parse_timestamp": "2026-11-23T22:38:57.872877",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9106,7 +9106,7 @@
     "word_count": 189,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.327996",
+    "parse_timestamp": "2026-11-23T22:38:57.950004",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9199,7 +9199,7 @@
     "word_count": 317,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.377311",
+    "parse_timestamp": "2026-11-23T22:38:58.001158",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9294,7 +9294,7 @@
     "word_count": 932,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.497632",
+    "parse_timestamp": "2026-11-23T22:38:58.128875",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9392,7 +9392,7 @@
     "word_count": 1401,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.695695",
+    "parse_timestamp": "2026-11-23T22:38:58.347083",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9484,7 +9484,7 @@
     "word_count": 393,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.789803",
+    "parse_timestamp": "2026-11-23T22:38:58.454397",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9577,7 +9577,7 @@
     "word_count": 1399,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:02.990195",
+    "parse_timestamp": "2026-11-23T22:38:58.647050",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9669,7 +9669,7 @@
     "word_count": 232,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.028639",
+    "parse_timestamp": "2026-11-23T22:38:58.728894",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9762,7 +9762,7 @@
     "word_count": 1302,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.226411",
+    "parse_timestamp": "2026-11-23T22:38:58.909386",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9855,7 +9855,7 @@
     "word_count": 1285,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.392845",
+    "parse_timestamp": "2026-11-23T22:38:59.125950",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9949,7 +9949,7 @@
     "word_count": 1377,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.600206",
+    "parse_timestamp": "2026-11-23T22:38:59.342695",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10040,7 +10040,7 @@
     "word_count": 1363,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.793616",
+    "parse_timestamp": "2026-11-23T22:38:59.563152",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10128,7 +10128,7 @@
     "word_count": 1416,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:03.989490",
+    "parse_timestamp": "2026-11-23T22:38:59.785746",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10221,7 +10221,7 @@
     "word_count": 627,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.075073",
+    "parse_timestamp": "2026-11-23T22:38:59.876241",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10313,7 +10313,7 @@
     "word_count": 1415,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.278483",
+    "parse_timestamp": "2026-11-23T22:39:00.105672",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10404,7 +10404,7 @@
     "word_count": 1241,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.472000",
+    "parse_timestamp": "2026-11-23T22:39:00.321270",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10499,7 +10499,7 @@
     "word_count": 407,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.532473",
+    "parse_timestamp": "2026-11-23T22:39:00.385060",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10597,7 +10597,7 @@
     "word_count": 807,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.667915",
+    "parse_timestamp": "2026-11-23T22:39:00.539866",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10691,7 +10691,7 @@
     "word_count": 423,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.728917",
+    "parse_timestamp": "2026-11-23T22:39:00.606057",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10793,7 +10793,7 @@
     "word_count": 1314,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:04.921824",
+    "parse_timestamp": "2026-11-23T22:39:00.819796",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10885,7 +10885,7 @@
     "word_count": 638,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:05.009321",
+    "parse_timestamp": "2026-11-23T22:39:00.912468",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10977,7 +10977,7 @@
     "word_count": 1405,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:05.217334",
+    "parse_timestamp": "2026-11-23T22:39:01.144589",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11072,7 +11072,7 @@
     "word_count": 1033,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:05.368652",
+    "parse_timestamp": "2026-11-23T22:39:01.313969",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11160,7 +11160,7 @@
     "word_count": 1536,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:05.559309",
+    "parse_timestamp": "2026-11-23T22:39:01.529248",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11250,7 +11250,7 @@
     "word_count": 1363,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:05.753453",
+    "parse_timestamp": "2026-11-23T22:39:01.749026",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11337,7 +11337,7 @@
     "word_count": 1349,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.021318",
+    "parse_timestamp": "2026-11-23T22:39:02.042040",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11426,7 +11426,7 @@
     "word_count": 1425,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.214493",
+    "parse_timestamp": "2026-11-23T22:39:02.217919",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11525,7 +11525,7 @@
     "word_count": 874,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.332937",
+    "parse_timestamp": "2026-11-23T22:39:02.393025",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11629,7 +11629,7 @@
     "word_count": 804,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.471777",
+    "parse_timestamp": "2026-11-23T22:39:02.539225",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11730,7 +11730,7 @@
     "word_count": 953,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.598397",
+    "parse_timestamp": "2026-11-23T22:39:02.676346",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11822,7 +11822,7 @@
     "word_count": 1279,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.784986",
+    "parse_timestamp": "2026-11-23T22:39:02.888990",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11905,7 +11905,7 @@
     "word_count": 1249,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:06.965194",
+    "parse_timestamp": "2026-11-23T22:39:03.091401",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11997,7 +11997,7 @@
     "word_count": 490,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.035625",
+    "parse_timestamp": "2026-11-23T22:39:03.168192",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12083,7 +12083,7 @@
     "word_count": 528,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.125107",
+    "parse_timestamp": "2026-11-23T22:39:03.261505",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12164,7 +12164,7 @@
     "word_count": 1300,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.316390",
+    "parse_timestamp": "2026-11-23T22:39:03.477147",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12250,7 +12250,7 @@
     "word_count": 1247,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.490853",
+    "parse_timestamp": "2026-11-23T22:39:03.672971",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12335,7 +12335,7 @@
     "word_count": 375,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.544777",
+    "parse_timestamp": "2026-11-23T22:39:03.730305",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12424,7 +12424,7 @@
     "word_count": 808,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.683415",
+    "parse_timestamp": "2026-11-23T22:39:03.887809",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12507,99 +12507,7 @@
     "word_count": 199,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.721871",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0641",
-    "source_file_key": "2023-0641",
-    "docket_numbers": [
-      "2023-0641"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Brandon Brymer",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-06/20230641.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230641.pdf",
-    "date_argued": null,
-    "date_issued": "2025-05-19",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (MacLeod, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "MacLeod",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "dismissed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "civil_procedure"
-    ],
-    "rsa_citations": [
-      "RSA 318-B:2, I",
-      "RSA 318-B:28-b",
-      "RSA 318-B:2, i",
-      "RSA 318-B:28-b, III",
-      "RSA 318-B:28-b, I",
-      "RSA 318"
-    ],
-    "rsa_primary": "RSA 318-B:2, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 895,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:07.866018",
+    "parse_timestamp": "2026-11-23T22:39:03.928398",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12693,7 +12601,99 @@
     "word_count": 1033,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.020652",
+    "parse_timestamp": "2026-11-23T22:39:04.127774",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0641",
+    "source_file_key": "2023-0641",
+    "docket_numbers": [
+      "2023-0641"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Brandon Brymer",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-06/20230641.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230641.pdf",
+    "date_argued": null,
+    "date_issued": "2025-05-19",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (MacLeod, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "MacLeod",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "dismissed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "civil_procedure"
+    ],
+    "rsa_citations": [
+      "RSA 318-B:2, I",
+      "RSA 318-B:28-b",
+      "RSA 318-B:2, i",
+      "RSA 318-B:28-b, III",
+      "RSA 318-B:28-b, I",
+      "RSA 318"
+    ],
+    "rsa_primary": "RSA 318-B:2, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 895,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:04.256182",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12786,7 +12786,7 @@
     "word_count": 680,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.143299",
+    "parse_timestamp": "2026-11-23T22:39:04.399039",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12876,7 +12876,7 @@
     "word_count": 1115,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.288394",
+    "parse_timestamp": "2026-11-23T22:39:04.553207",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12964,7 +12964,7 @@
     "word_count": 286,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.336293",
+    "parse_timestamp": "2026-11-23T22:39:04.603277",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13050,7 +13050,7 @@
     "word_count": 585,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.450776",
+    "parse_timestamp": "2026-11-23T22:39:04.733877",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13141,7 +13141,7 @@
     "word_count": 681,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.542431",
+    "parse_timestamp": "2026-11-23T22:39:04.832229",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13239,7 +13239,7 @@
     "word_count": 1374,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.736300",
+    "parse_timestamp": "2026-11-23T22:39:05.049418",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13330,7 +13330,7 @@
     "word_count": 1256,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:08.922928",
+    "parse_timestamp": "2026-11-23T22:39:05.258223",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13414,7 +13414,7 @@
     "word_count": 1307,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.113624",
+    "parse_timestamp": "2026-11-23T22:39:05.473154",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13510,7 +13510,88 @@
     "word_count": 1061,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.275761",
+    "parse_timestamp": "2026-11-23T22:39:05.658933",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0346",
+    "source_file_key": "2024-0346",
+    "docket_numbers": [
+      "2024-0346"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Appeal of New Hampshire Department of Corrections",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20240346.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240346.pdf",
+    "date_argued": null,
+    "date_issued": "2025-04-16",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "superior court summary",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": null,
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "administrative_law",
+      "employment"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1341,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:05.832682",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13599,7 +13680,7 @@
     "word_count": 1372,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.458010",
+    "parse_timestamp": "2026-11-23T22:39:06.073497",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13684,7 +13765,7 @@
     "word_count": 1350,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.667487",
+    "parse_timestamp": "2026-11-23T22:39:06.299304",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13772,7 +13853,7 @@
     "word_count": 980,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.816920",
+    "parse_timestamp": "2026-11-23T22:39:06.473064",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13857,7 +13938,7 @@
     "word_count": 205,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:09.856306",
+    "parse_timestamp": "2026-11-23T22:39:06.514802",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13944,88 +14025,7 @@
     "word_count": 1344,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.044850",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0346",
-    "source_file_key": "2024-0346",
-    "docket_numbers": [
-      "2024-0346"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Appeal of New Hampshire Department of Corrections",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20240346.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240346.pdf",
-    "date_argued": null,
-    "date_issued": "2025-04-16",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "superior court summary",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": null,
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "administrative_law",
-      "employment"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1341,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.233153",
+    "parse_timestamp": "2026-11-23T22:39:06.726650",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14115,7 +14115,7 @@
     "word_count": 885,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.354216",
+    "parse_timestamp": "2026-11-23T22:39:06.855298",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14204,7 +14204,94 @@
     "word_count": 394,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.444133",
+    "parse_timestamp": "2026-11-23T22:39:06.960690",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0446",
+    "source_file_key": "2024-0446",
+    "docket_numbers": [
+      "2024-0446"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Dr. Sikhar Nath Banerjee Trust v. Tom Conway Tree Services LLC",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-05/20240446.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240446.pdf",
+    "date_argued": null,
+    "date_issued": "2025-04-14",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Ignatius, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Ignatius",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "statutory_interpretation",
+      "property",
+      "contract"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 908,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:07.086463",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14302,7 +14389,7 @@
     "word_count": 1070,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.581097",
+    "parse_timestamp": "2026-11-23T22:39:07.267261",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14390,7 +14477,7 @@
     "word_count": 715,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.701523",
+    "parse_timestamp": "2026-11-23T22:39:07.368500",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14480,7 +14567,7 @@
     "word_count": 1091,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:10.842849",
+    "parse_timestamp": "2026-11-23T22:39:07.562102",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14566,7 +14653,7 @@
     "word_count": 1408,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.042983",
+    "parse_timestamp": "2026-11-23T22:39:07.779175",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14654,94 +14741,7 @@
     "word_count": 779,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.197232",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0446",
-    "source_file_key": "2024-0446",
-    "docket_numbers": [
-      "2024-0446"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Dr. Sikhar Nath Banerjee Trust v. Tom Conway Tree Services LLC",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-05/20240446.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240446.pdf",
-    "date_argued": null,
-    "date_issued": "2025-04-14",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Ignatius, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Ignatius",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "statutory_interpretation",
-      "property",
-      "contract"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 908,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.317200",
+    "parse_timestamp": "2026-11-23T22:39:07.909244",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14826,7 +14826,7 @@
     "word_count": 408,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.410163",
+    "parse_timestamp": "2026-11-23T22:39:08.019300",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14915,7 +14915,7 @@
     "word_count": 1344,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.630100",
+    "parse_timestamp": "2026-11-23T22:39:08.264795",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15003,7 +15003,7 @@
     "word_count": 485,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.698861",
+    "parse_timestamp": "2026-11-23T22:39:08.337089",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15099,89 +15099,7 @@
     "word_count": 926,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:11.820388",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0628",
-    "source_file_key": "2022-0628",
-    "docket_numbers": [
-      "2022-0628"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Bradley Caprarello",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20220628.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20220628.pdf",
-    "date_argued": null,
-    "date_issued": "2025-04-10",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:2",
-      "RSA 644:9-a"
-    ],
-    "rsa_primary": "RSA 632-A:2",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1316,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:12.116016",
+    "parse_timestamp": "2026-11-23T22:39:08.463943",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15271,7 +15189,89 @@
     "word_count": 1164,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:12.507471",
+    "parse_timestamp": "2026-11-23T22:39:08.895487",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0628",
+    "source_file_key": "2022-0628",
+    "docket_numbers": [
+      "2022-0628"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Bradley Caprarello",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20220628.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20220628.pdf",
+    "date_argued": null,
+    "date_issued": "2025-04-10",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:2",
+      "RSA 644:9-a"
+    ],
+    "rsa_primary": "RSA 632-A:2",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1316,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:09.206951",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15354,7 +15354,7 @@
     "word_count": 1286,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:12.696140",
+    "parse_timestamp": "2026-11-23T22:39:09.422428",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15439,7 +15439,7 @@
     "word_count": 1137,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:12.876542",
+    "parse_timestamp": "2026-11-23T22:39:09.622883",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15525,7 +15525,7 @@
     "word_count": 1388,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.046798",
+    "parse_timestamp": "2026-11-23T22:39:09.804943",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15615,7 +15615,7 @@
     "word_count": 1363,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.253994",
+    "parse_timestamp": "2026-11-23T22:39:10.041496",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15704,7 +15704,7 @@
     "word_count": 1365,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.450163",
+    "parse_timestamp": "2026-11-23T22:39:10.261034",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15791,7 +15791,7 @@
     "word_count": 1398,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.652285",
+    "parse_timestamp": "2026-11-23T22:39:10.479365",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15882,7 +15882,7 @@
     "word_count": 1488,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.860039",
+    "parse_timestamp": "2026-11-23T22:39:10.703595",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15970,7 +15970,7 @@
     "word_count": 500,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:13.936899",
+    "parse_timestamp": "2026-11-23T22:39:10.784586",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16058,7 +16058,7 @@
     "word_count": 298,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.013108",
+    "parse_timestamp": "2026-11-23T22:39:10.875788",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16144,174 +16144,7 @@
     "word_count": 572,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.102889",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0213",
-    "source_file_key": "2023-0213",
-    "docket_numbers": [
-      "2023-0213"
-    ],
-    "citation": "2024 N.H. 25",
-    "citation_year": 2024,
-    "citation_seq": 25,
-    "case_name": "State of New Hampshire v. Kenneth J. Lewis, Jr.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20230213.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230213.pdf",
-    "date_argued": null,
-    "date_issued": "2025-03-26",
-    "days_to_decision": null,
-    "term_year": 2024,
-    "lower_court": "Circuit Court (Quigley, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Quigley",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "competency",
-      "constitutional",
-      "evidence"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "-14 (concluding that a\ndefendant’s medical and mental health records provided to the forensic\nexaminer in competency proceedings were not exempt from statutory\nprivileges). Specifically, privileges may yield when: (1) a statute specifically\n3",
-    "word_count": 1392,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.296991",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0487",
-    "source_file_key": "2023-0487",
-    "docket_numbers": [
-      "2023-0487"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Joshua Kandoll",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20230487.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230487.pdf",
-    "date_argued": null,
-    "date_issued": "2025-03-26",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:3, III",
-      "RSA 645:1, II"
-    ],
-    "rsa_primary": "RSA 632-A:3, III",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "substantial_evidence"
-    ],
-    "summary_paragraph": "",
-    "word_count": 1340,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.490493",
+    "parse_timestamp": "2026-11-23T22:39:10.969607",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16401,7 +16234,258 @@
     "word_count": 1227,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.671693",
+    "parse_timestamp": "2026-11-23T22:39:11.161050",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0213",
+    "source_file_key": "2023-0213",
+    "docket_numbers": [
+      "2023-0213"
+    ],
+    "citation": "2024 N.H. 25",
+    "citation_year": 2024,
+    "citation_seq": 25,
+    "case_name": "State of New Hampshire v. Kenneth J. Lewis, Jr.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20230213.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230213.pdf",
+    "date_argued": null,
+    "date_issued": "2025-03-26",
+    "days_to_decision": null,
+    "term_year": 2024,
+    "lower_court": "Circuit Court (Quigley, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Quigley",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "competency",
+      "constitutional",
+      "evidence"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "-14 (concluding that a\ndefendant’s medical and mental health records provided to the forensic\nexaminer in competency proceedings were not exempt from statutory\nprivileges). Specifically, privileges may yield when: (1) a statute specifically\n3",
+    "word_count": 1392,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:11.379058",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0487",
+    "source_file_key": "2023-0487",
+    "docket_numbers": [
+      "2023-0487"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Joshua Kandoll",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20230487.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230487.pdf",
+    "date_argued": null,
+    "date_issued": "2025-03-26",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:3, III",
+      "RSA 645:1, II"
+    ],
+    "rsa_primary": "RSA 632-A:3, III",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "substantial_evidence"
+    ],
+    "summary_paragraph": "",
+    "word_count": 1340,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:11.553562",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0729",
+    "source_file_key": "2023-0729",
+    "docket_numbers": [
+      "2023-0729"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Ghenton Doty",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20230729.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230729.pdf",
+    "date_argued": null,
+    "date_issued": "2025-03-25",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Colburn, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Colburn",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal"
+    ],
+    "rsa_citations": [
+      "RSA 642:8, I",
+      "RSA 626:2, II"
+    ],
+    "rsa_primary": "RSA 642:8, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "",
+    "word_count": 1483,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:11.786502",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16490,7 +16574,7 @@
     "word_count": 446,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.747171",
+    "parse_timestamp": "2026-11-23T22:39:11.900623",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16579,7 +16663,7 @@
     "word_count": 512,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.821790",
+    "parse_timestamp": "2026-11-23T22:39:11.979934",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16664,91 +16748,7 @@
     "word_count": 255,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:14.866898",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0729",
-    "source_file_key": "2023-0729",
-    "docket_numbers": [
-      "2023-0729"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Ghenton Doty",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/20230729.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230729.pdf",
-    "date_argued": null,
-    "date_issued": "2025-03-25",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Colburn, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Colburn",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal"
-    ],
-    "rsa_citations": [
-      "RSA 642:8, I",
-      "RSA 626:2, II"
-    ],
-    "rsa_primary": "RSA 642:8, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "",
-    "word_count": 1483,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.077087",
+    "parse_timestamp": "2026-11-23T22:39:12.030808",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16835,7 +16835,7 @@
     "word_count": 429,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.140639",
+    "parse_timestamp": "2026-11-23T22:39:12.097889",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -16923,7 +16923,7 @@
     "word_count": 597,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.248577",
+    "parse_timestamp": "2026-11-23T22:39:12.218803",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17012,7 +17012,7 @@
     "word_count": 1204,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.421456",
+    "parse_timestamp": "2026-11-23T22:39:12.412492",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17098,7 +17098,7 @@
     "word_count": 1451,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.623159",
+    "parse_timestamp": "2026-11-23T22:39:12.634870",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17181,7 +17181,7 @@
     "word_count": 1280,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:15.819986",
+    "parse_timestamp": "2026-11-23T22:39:12.843056",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17265,7 +17265,7 @@
     "word_count": 1337,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.019188",
+    "parse_timestamp": "2026-11-23T22:39:13.068765",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17354,7 +17354,7 @@
     "word_count": 1305,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.216787",
+    "parse_timestamp": "2026-11-23T22:39:13.285734",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17438,171 +17438,7 @@
     "word_count": 1352,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.464389",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0545",
-    "source_file_key": "2023-0545",
-    "docket_numbers": [
-      "2023-0545"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Merrimack Premium Outlets, LLC & a. v. Town of Merrimack",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230545.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230545.pdf",
-    "date_argued": null,
-    "date_issued": "2025-02-28",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Colburn, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Colburn",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 4,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "civil_procedure",
-      "statutory_interpretation",
-      "constitutional",
-      "property",
-      "contract",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 75:8"
-    ],
-    "rsa_primary": "RSA 75:8",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1373,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.662761",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0441",
-    "source_file_key": "2024-0441",
-    "docket_numbers": [
-      "2024-0441"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "K.F. v. T.D.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240441.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240441.pdf",
-    "date_argued": null,
-    "date_issued": "2025-02-28",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "reversed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "domestic_violence"
-    ],
-    "rsa_citations": [
-      "RSA 633:3-a",
-      "RSA 633:3-a, I",
-      "RSA 633:3-a, II"
-    ],
-    "rsa_primary": "RSA 633:3-a",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1139,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.831021",
+    "parse_timestamp": "2026-11-23T22:39:13.556550",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17689,7 +17525,171 @@
     "word_count": 604,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:16.913769",
+    "parse_timestamp": "2026-11-23T22:39:13.644230",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0545",
+    "source_file_key": "2023-0545",
+    "docket_numbers": [
+      "2023-0545"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Merrimack Premium Outlets, LLC & a. v. Town of Merrimack",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230545.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230545.pdf",
+    "date_argued": null,
+    "date_issued": "2025-02-28",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Colburn, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Colburn",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 4,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "civil_procedure",
+      "statutory_interpretation",
+      "constitutional",
+      "property",
+      "contract",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 75:8"
+    ],
+    "rsa_primary": "RSA 75:8",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1373,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:13.867515",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0441",
+    "source_file_key": "2024-0441",
+    "docket_numbers": [
+      "2024-0441"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "K.F. v. T.D.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240441.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240441.pdf",
+    "date_argued": null,
+    "date_issued": "2025-02-28",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "reversed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "domestic_violence"
+    ],
+    "rsa_citations": [
+      "RSA 633:3-a",
+      "RSA 633:3-a, I",
+      "RSA 633:3-a, II"
+    ],
+    "rsa_primary": "RSA 633:3-a",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1139,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:14.057240",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17774,7 +17774,7 @@
     "word_count": 600,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.009923",
+    "parse_timestamp": "2026-11-23T22:39:14.158355",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17864,7 +17864,7 @@
     "word_count": 650,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.131455",
+    "parse_timestamp": "2026-11-23T22:39:14.287652",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -17950,7 +17950,7 @@
     "word_count": 665,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.224864",
+    "parse_timestamp": "2026-11-23T22:39:14.386104",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18037,7 +18037,7 @@
     "word_count": 1033,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.377857",
+    "parse_timestamp": "2026-11-23T22:39:14.557210",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18121,7 +18121,7 @@
     "word_count": 1240,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.582521",
+    "parse_timestamp": "2026-11-23T22:39:14.782883",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18200,7 +18200,7 @@
     "word_count": 1086,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.747722",
+    "parse_timestamp": "2026-11-23T22:39:14.955050",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18284,7 +18284,90 @@
     "word_count": 1075,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:17.916486",
+    "parse_timestamp": "2026-11-23T22:39:15.139742",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0577",
+    "source_file_key": "2024-0577",
+    "docket_numbers": [
+      "2024-0577"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "D.D. v. B.B.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20240577.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240577.pdf",
+    "date_argued": null,
+    "date_issued": "2025-02-18",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "LeDuc",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "statutory_interpretation",
+      "domestic_violence"
+    ],
+    "rsa_citations": [
+      "RSA 633:3-a, III"
+    ],
+    "rsa_primary": "RSA 633:3-a, III",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 631,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:15.229387",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18370,90 +18453,7 @@
     "word_count": 949,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.066511",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0577",
-    "source_file_key": "2024-0577",
-    "docket_numbers": [
-      "2024-0577"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "D.D. v. B.B.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-03/20240577.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240577.pdf",
-    "date_argued": null,
-    "date_issued": "2025-02-18",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "LeDuc",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "statutory_interpretation",
-      "domestic_violence"
-    ],
-    "rsa_citations": [
-      "RSA 633:3-a, III"
-    ],
-    "rsa_primary": "RSA 633:3-a, III",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 631,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.151486",
+    "parse_timestamp": "2026-11-23T22:39:15.400913",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18532,7 +18532,7 @@
     "word_count": 176,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.187434",
+    "parse_timestamp": "2026-11-23T22:39:15.438677",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18615,167 +18615,7 @@
     "word_count": 242,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.233381",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0281",
-    "source_file_key": "2023-0281",
-    "docket_numbers": [
-      "2023-0281"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Jared Goodell v. Brandie Wells Roof",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230281.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230281.pdf",
-    "date_argued": null,
-    "date_issued": "2025-02-12",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Smith, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Smith",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 4,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "civil_procedure",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 349:10",
-      "RSA 358-A:2",
-      "RSA 507:15"
-    ],
-    "rsa_primary": "RSA 349:10",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1282,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.433338",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0536",
-    "source_file_key": "2023-0536",
-    "docket_numbers": [
-      "2023-0536"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Christopher R. Moen v. David H. Moen",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230536.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230536.pdf",
-    "date_argued": null,
-    "date_issued": "2025-02-12",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court (Yazinski, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Yazinski",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 4,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "statutory_interpretation",
-      "property",
-      "contract",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 547-C",
-      "RSA 547-C:30",
-      "RSA 547-C:29"
-    ],
-    "rsa_primary": "RSA 547-C",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1378,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.618640",
+    "parse_timestamp": "2026-11-23T22:39:15.486568",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18856,7 +18696,167 @@
     "word_count": 1428,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:18.833074",
+    "parse_timestamp": "2026-11-23T22:39:15.717323",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0281",
+    "source_file_key": "2023-0281",
+    "docket_numbers": [
+      "2023-0281"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Jared Goodell v. Brandie Wells Roof",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230281.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230281.pdf",
+    "date_argued": null,
+    "date_issued": "2025-02-12",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Smith, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Smith",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 4,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "civil_procedure",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 349:10",
+      "RSA 358-A:2",
+      "RSA 507:15"
+    ],
+    "rsa_primary": "RSA 349:10",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1282,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:15.926182",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0536",
+    "source_file_key": "2023-0536",
+    "docket_numbers": [
+      "2023-0536"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Christopher R. Moen v. David H. Moen",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20230536.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20230536.pdf",
+    "date_argued": null,
+    "date_issued": "2025-02-12",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Yazinski, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Yazinski",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 4,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "statutory_interpretation",
+      "property",
+      "contract",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 547-C",
+      "RSA 547-C:30",
+      "RSA 547-C:29"
+    ],
+    "rsa_primary": "RSA 547-C",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1378,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:16.132993",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -18938,7 +18938,7 @@
     "word_count": 1350,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.045171",
+    "parse_timestamp": "2026-11-23T22:39:16.360545",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19017,7 +19017,7 @@
     "word_count": 794,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.156571",
+    "parse_timestamp": "2026-11-23T22:39:16.478338",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19099,7 +19099,7 @@
     "word_count": 1349,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.369924",
+    "parse_timestamp": "2026-11-23T22:39:16.714433",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19182,7 +19182,7 @@
     "word_count": 821,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.521304",
+    "parse_timestamp": "2026-11-23T22:39:16.880773",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19273,7 +19273,7 @@
     "word_count": 1474,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.719881",
+    "parse_timestamp": "2026-11-23T22:39:17.067582",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19359,7 +19359,7 @@
     "word_count": 616,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:19.818238",
+    "parse_timestamp": "2026-11-23T22:39:17.208684",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19441,7 +19441,7 @@
     "word_count": 1427,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.059615",
+    "parse_timestamp": "2026-11-23T22:39:17.453303",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19522,7 +19522,7 @@
     "word_count": 1010,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.185468",
+    "parse_timestamp": "2026-11-23T22:39:17.584969",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19606,7 +19606,7 @@
     "word_count": 666,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.322004",
+    "parse_timestamp": "2026-11-23T22:39:17.743420",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19685,7 +19685,7 @@
     "word_count": 224,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.362745",
+    "parse_timestamp": "2026-11-23T22:39:17.786107",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19767,7 +19767,165 @@
     "word_count": 1093,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.552860",
+    "parse_timestamp": "2026-11-23T22:39:17.995130",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0208",
+    "source_file_key": "2024-0208",
+    "docket_numbers": [
+      "2024-0208"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Lefebvre’s Towing, LLC v. Shakira Caraballo",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240208.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240208.pdf",
+    "date_argued": null,
+    "date_issued": "2025-01-24",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Circuit Court (Zaino, J.)",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Zaino",
+    "case_type": null,
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [],
+    "rsa_citations": [
+      "RSA 262:40-a, IV"
+    ],
+    "rsa_primary": "RSA 262:40-a, IV",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 363,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:18.056402",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0100",
+    "source_file_key": "2024-0100",
+    "docket_numbers": [
+      "2024-0100"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Normand E. Hebert & a. v. Board of Directors, Red Sleigh Condominium Association",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240100.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240100.pdf",
+    "date_argued": null,
+    "date_issued": "2025-01-24",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Bornstein, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Bornstein",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "civil_procedure"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 257,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:18.105419",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19849,7 +20007,7 @@
     "word_count": 1309,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.733452",
+    "parse_timestamp": "2026-11-23T22:39:18.309695",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -19935,165 +20093,7 @@
     "word_count": 393,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.803246",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0208",
-    "source_file_key": "2024-0208",
-    "docket_numbers": [
-      "2024-0208"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Lefebvre’s Towing, LLC v. Shakira Caraballo",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240208.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240208.pdf",
-    "date_argued": null,
-    "date_issued": "2025-01-24",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Circuit Court (Zaino, J.)",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Zaino",
-    "case_type": null,
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [],
-    "rsa_citations": [
-      "RSA 262:40-a, IV"
-    ],
-    "rsa_primary": "RSA 262:40-a, IV",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 363,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.860822",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0100",
-    "source_file_key": "2024-0100",
-    "docket_numbers": [
-      "2024-0100"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Normand E. Hebert & a. v. Board of Directors, Red Sleigh Condominium Association",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240100.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240100.pdf",
-    "date_argued": null,
-    "date_issued": "2025-01-24",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Bornstein, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Bornstein",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "civil_procedure"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 257,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.907466",
+    "parse_timestamp": "2026-11-23T22:39:18.382886",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20172,7 +20172,7 @@
     "word_count": 300,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:20.958715",
+    "parse_timestamp": "2026-11-23T22:39:18.436730",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20249,7 +20249,7 @@
     "word_count": 1455,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.170543",
+    "parse_timestamp": "2026-11-23T22:39:18.665424",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20333,7 +20333,7 @@
     "word_count": 1400,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.377250",
+    "parse_timestamp": "2026-11-23T22:39:18.893749",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20413,90 +20413,7 @@
     "word_count": 1306,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.562280",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0141",
-    "source_file_key": "2024-0141",
-    "docket_numbers": [
-      "2024-0141"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Three Ponds Investment, LLC v. Town of Milton & a.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240141.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240141.pdf",
-    "date_argued": null,
-    "date_issued": "2025-01-14",
-    "days_to_decision": null,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Howard, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Howard",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "constitutional",
-      "property"
-    ],
-    "rsa_citations": [
-      "RSA 677:15",
-      "RSA 677:15, V"
-    ],
-    "rsa_primary": "RSA 677:15",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1132,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.737875",
+    "parse_timestamp": "2026-11-23T22:39:19.101258",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20583,7 +20500,90 @@
     "word_count": 1167,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.914742",
+    "parse_timestamp": "2026-11-23T22:39:19.302330",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0141",
+    "source_file_key": "2024-0141",
+    "docket_numbers": [
+      "2024-0141"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Three Ponds Investment, LLC v. Town of Milton & a.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/20240141.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2025/20240141.pdf",
+    "date_argued": null,
+    "date_issued": "2025-01-14",
+    "days_to_decision": null,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Howard, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Howard",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Donovan, and Countway, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "constitutional",
+      "property"
+    ],
+    "rsa_citations": [
+      "RSA 677:15",
+      "RSA 677:15, V"
+    ],
+    "rsa_primary": "RSA 677:15",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1132,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-11-23T22:39:19.494754",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20665,7 +20665,7 @@
     "word_count": 326,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:21.966269",
+    "parse_timestamp": "2026-11-23T22:39:19.548843",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20746,7 +20746,7 @@
     "word_count": 1423,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.173598",
+    "parse_timestamp": "2026-11-23T22:39:19.774040",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20825,7 +20825,7 @@
     "word_count": 466,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.243700",
+    "parse_timestamp": "2026-11-23T22:39:19.848034",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20913,7 +20913,7 @@
     "word_count": 1330,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.462422",
+    "parse_timestamp": "2026-11-23T22:39:20.087340",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -20991,7 +20991,7 @@
     "word_count": 1378,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.663753",
+    "parse_timestamp": "2026-11-23T22:39:20.308758",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -21068,7 +21068,7 @@
     "word_count": 193,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.700575",
+    "parse_timestamp": "2026-11-23T22:39:20.347383",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -21156,7 +21156,7 @@
     "word_count": 839,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-11-16T20:58:22.844008",
+    "parse_timestamp": "2026-11-23T22:39:20.504068",
     "parse_confidence": 0.8,
     "manual_override": false
   }
