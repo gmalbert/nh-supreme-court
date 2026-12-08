@@ -97,7 +97,7 @@
     "word_count": 2541,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:09.665104",
+    "parse_timestamp": "2026-12-08T00:27:59.053642",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -195,7 +195,7 @@
     "word_count": 3704,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:10.594807",
+    "parse_timestamp": "2026-12-08T00:27:59.734354",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -289,7 +289,7 @@
     "word_count": 4300,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:11.718391",
+    "parse_timestamp": "2026-12-08T00:28:00.565989",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -388,7 +388,7 @@
     "word_count": 2015,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:12.233330",
+    "parse_timestamp": "2026-12-08T00:28:00.933500",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -482,7 +482,7 @@
     "word_count": 1731,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:12.742877",
+    "parse_timestamp": "2026-12-08T00:28:01.319728",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -582,7 +582,7 @@
     "word_count": 3351,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:13.646803",
+    "parse_timestamp": "2026-12-08T00:28:01.982017",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -686,7 +686,7 @@
     "word_count": 3300,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:14.482888",
+    "parse_timestamp": "2026-12-08T00:28:02.604417",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -790,7 +790,7 @@
     "word_count": 1684,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:14.983545",
+    "parse_timestamp": "2026-12-08T00:28:02.953289",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -898,7 +898,7 @@
     "word_count": 2254,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:15.582339",
+    "parse_timestamp": "2026-12-08T00:28:03.414239",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -993,7 +993,7 @@
     "word_count": 4052,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:16.790004",
+    "parse_timestamp": "2026-12-08T00:28:04.312332",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1085,7 +1085,7 @@
     "word_count": 1411,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:17.191815",
+    "parse_timestamp": "2026-12-08T00:28:04.614301",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1181,7 +1181,7 @@
     "word_count": 3146,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:18.031906",
+    "parse_timestamp": "2026-12-08T00:28:05.231786",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1262,95 +1262,7 @@
     "word_count": 6238,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:19.820704",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0531",
-    "source_file_key": "2025041towerhill",
-    "docket_numbers": [
-      "2024-0531"
-    ],
-    "citation": "2025 N.H. 41",
-    "citation_year": 2025,
-    "citation_seq": 41,
-    "case_name": "Appeal of Tower Hill Tavern, LLC",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-09/2025041towerhill.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025041towerhill.pdf",
-    "date_argued": "2025-05-06",
-    "date_issued": "2025-09-12",
-    "days_to_decision": 129,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "reversed_and_remanded",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 3,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "3-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "administrative_law",
-      "statutory_interpretation",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 179:5, I",
-      "RSA 179:5",
-      "RSA 541:13"
-    ],
-    "rsa_primary": "RSA 179:5, I",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The petitioner, Tower Hill Tavern, LLC (Tower Hill), appeals an order\nof the New Hampshire Liquor Commission (commission) imposing a $5,000 fine\nand revoking Tower Hill’s liquor license based on overservice of a patron. The\nprincipal question before us is whether there was sufficient evidence that\nTower Hill “serve[d] an individual . . . who a reasonable and prudent person\nwould know is intoxicated.” RSA 179:5, I (2022). Because we determine that\nthe evidence was insufficient to establish a violation of the statute, we reverse\nand remand.\nI. Background",
-    "word_count": 1519,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:20.293089",
+    "parse_timestamp": "2026-12-08T00:28:06.548045",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1445,7 +1357,95 @@
     "word_count": 2941,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:21.055452",
+    "parse_timestamp": "2026-12-08T00:28:07.170846",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0531",
+    "source_file_key": "2025041towerhill",
+    "docket_numbers": [
+      "2024-0531"
+    ],
+    "citation": "2025 N.H. 41",
+    "citation_year": 2025,
+    "citation_seq": 41,
+    "case_name": "Appeal of Tower Hill Tavern, LLC",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-09/2025041towerhill.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025041towerhill.pdf",
+    "date_argued": "2025-05-06",
+    "date_issued": "2025-09-12",
+    "days_to_decision": 129,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "reversed_and_remanded",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "administrative_law",
+      "statutory_interpretation",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 179:5, I",
+      "RSA 179:5",
+      "RSA 541:13"
+    ],
+    "rsa_primary": "RSA 179:5, I",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The petitioner, Tower Hill Tavern, LLC (Tower Hill), appeals an order\nof the New Hampshire Liquor Commission (commission) imposing a $5,000 fine\nand revoking Tower Hill’s liquor license based on overservice of a patron. The\nprincipal question before us is whether there was sufficient evidence that\nTower Hill “serve[d] an individual . . . who a reasonable and prudent person\nwould know is intoxicated.” RSA 179:5, I (2022). Because we determine that\nthe evidence was insufficient to establish a violation of the statute, we reverse\nand remand.\nI. Background",
+    "word_count": 1519,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-08T00:28:07.491940",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1539,7 +1539,7 @@
     "word_count": 4174,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:22.134040",
+    "parse_timestamp": "2026-12-08T00:28:08.272425",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1633,7 +1633,7 @@
     "word_count": 3011,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:22.976735",
+    "parse_timestamp": "2026-12-08T00:28:08.899218",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1745,7 +1745,7 @@
     "word_count": 4412,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:24.116050",
+    "parse_timestamp": "2026-12-08T00:28:09.768126",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1839,7 +1839,7 @@
     "word_count": 4141,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:25.247031",
+    "parse_timestamp": "2026-12-08T00:28:10.553286",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1947,7 +1947,7 @@
     "word_count": 7018,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:27.092703",
+    "parse_timestamp": "2026-12-08T00:28:11.921639",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2036,7 +2036,7 @@
     "word_count": 3072,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:27.988430",
+    "parse_timestamp": "2026-12-08T00:28:12.583246",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2139,7 +2139,7 @@
     "word_count": 3065,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:28.848351",
+    "parse_timestamp": "2026-12-08T00:28:13.206525",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2231,7 +2231,7 @@
     "word_count": 5160,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:30.133448",
+    "parse_timestamp": "2026-12-08T00:28:14.150052",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2326,7 +2326,7 @@
     "word_count": 1972,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:30.699671",
+    "parse_timestamp": "2026-12-08T00:28:14.602381",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2417,7 +2417,7 @@
     "word_count": 2930,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:31.516413",
+    "parse_timestamp": "2026-12-08T00:28:15.212504",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2539,7 +2539,7 @@
     "word_count": 21819,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:36.745215",
+    "parse_timestamp": "2026-12-08T00:28:19.187094",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2631,7 +2631,7 @@
     "word_count": 2464,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:37.635891",
+    "parse_timestamp": "2026-12-08T00:28:19.626518",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2737,7 +2737,7 @@
     "word_count": 6304,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:39.228044",
+    "parse_timestamp": "2026-12-08T00:28:21.046125",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2842,7 +2842,7 @@
     "word_count": 3131,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:40.035051",
+    "parse_timestamp": "2026-12-08T00:28:21.698515",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2929,7 +2929,7 @@
     "word_count": 1399,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:40.462079",
+    "parse_timestamp": "2026-12-08T00:28:22.022040",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3030,7 +3030,7 @@
     "word_count": 2128,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:40.995893",
+    "parse_timestamp": "2026-12-08T00:28:22.420257",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3125,7 +3125,7 @@
     "word_count": 2230,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:41.623263",
+    "parse_timestamp": "2026-12-08T00:28:22.858070",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3228,7 +3228,7 @@
     "word_count": 1934,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:42.122074",
+    "parse_timestamp": "2026-12-08T00:28:23.259987",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3334,7 +3334,7 @@
     "word_count": 3549,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:43.017157",
+    "parse_timestamp": "2026-12-08T00:28:23.929462",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3440,7 +3440,7 @@
     "word_count": 5296,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:44.478482",
+    "parse_timestamp": "2026-12-08T00:28:25.007678",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3530,7 +3530,7 @@
     "word_count": 1501,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:44.956854",
+    "parse_timestamp": "2026-12-08T00:28:25.371726",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3610,7 +3610,7 @@
     "word_count": 3358,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:45.792814",
+    "parse_timestamp": "2026-12-08T00:28:25.990805",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3715,7 +3715,7 @@
     "word_count": 3044,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:46.637737",
+    "parse_timestamp": "2026-12-08T00:28:26.623843",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3802,7 +3802,7 @@
     "word_count": 2218,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:47.278898",
+    "parse_timestamp": "2026-12-08T00:28:27.124215",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3891,7 +3891,7 @@
     "word_count": 2837,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:48.062795",
+    "parse_timestamp": "2026-12-08T00:28:27.718153",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3976,7 +3976,7 @@
     "word_count": 2322,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:48.705814",
+    "parse_timestamp": "2026-12-08T00:28:28.190948",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4078,7 +4078,7 @@
     "word_count": 3700,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:49.559710",
+    "parse_timestamp": "2026-12-08T00:28:28.863767",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4167,7 +4167,7 @@
     "word_count": 3732,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:50.604086",
+    "parse_timestamp": "2026-12-08T00:28:29.640758",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4265,7 +4265,7 @@
     "word_count": 2886,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:51.409602",
+    "parse_timestamp": "2026-12-08T00:28:30.258424",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4369,7 +4369,7 @@
     "word_count": 5426,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:52.828898",
+    "parse_timestamp": "2026-12-08T00:28:31.342948",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4457,7 +4457,7 @@
     "word_count": 1303,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:53.226690",
+    "parse_timestamp": "2026-12-08T00:28:31.562916",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4543,7 +4543,7 @@
     "word_count": 2311,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:53.862606",
+    "parse_timestamp": "2026-12-08T00:28:32.118760",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4635,7 +4635,7 @@
     "word_count": 3648,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:55.033623",
+    "parse_timestamp": "2026-12-08T00:28:32.954955",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4727,99 +4727,7 @@
     "word_count": 3341,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:55.845949",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0634",
-    "source_file_key": "2025005warren",
-    "docket_numbers": [
-      "2022-0634"
-    ],
-    "citation": "2025 N.H. 5",
-    "citation_year": 2025,
-    "citation_seq": 5,
-    "case_name": "State v. Warren",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-01/2025005warren.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025005warren.pdf",
-    "date_argued": "2024-10-10",
-    "date_issued": "2025-01-22",
-    "days_to_decision": 104,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "competency",
-      "family_law",
-      "statutory_interpretation",
-      "constitutional",
-      "tort",
-      "evidence",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 631:1",
-      "RSA 631:2"
-    ],
-    "rsa_primary": "RSA 631:1",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo",
-      "plain_error"
-    ],
-    "summary_paragraph": "Presenting a question of first impression, the principal issue before\nus is whether permitting the victim to testify at trial via a one-way livestream\nvideo feed outside the presence of the defendant, Erin Warren, violated the\ndefendant’s right under the New Hampshire Constitution to meet the witnesses\nagainst her “face to face.” N.H. CONST. pt. I, art. 15. We hold that it did. We\nreverse the defendant’s second-degree assault conviction and remand.\nBecause we conclude with respect to the defendant’s conviction for first-degree\nassault that the error was harmless, we affirm that conviction.\nI",
-    "word_count": 5706,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:57.321175",
+    "parse_timestamp": "2026-12-08T00:28:33.569239",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4911,7 +4819,99 @@
     "word_count": 2468,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:58.048717",
+    "parse_timestamp": "2026-12-08T00:28:34.105750",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0634",
+    "source_file_key": "2025005warren",
+    "docket_numbers": [
+      "2022-0634"
+    ],
+    "citation": "2025 N.H. 5",
+    "citation_year": 2025,
+    "citation_seq": 5,
+    "case_name": "State v. Warren",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-01/2025005warren.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025005warren.pdf",
+    "date_argued": "2024-10-10",
+    "date_issued": "2025-01-22",
+    "days_to_decision": 104,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "competency",
+      "family_law",
+      "statutory_interpretation",
+      "constitutional",
+      "tort",
+      "evidence",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 631:1",
+      "RSA 631:2"
+    ],
+    "rsa_primary": "RSA 631:1",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo",
+      "plain_error"
+    ],
+    "summary_paragraph": "Presenting a question of first impression, the principal issue before\nus is whether permitting the victim to testify at trial via a one-way livestream\nvideo feed outside the presence of the defendant, Erin Warren, violated the\ndefendant’s right under the New Hampshire Constitution to meet the witnesses\nagainst her “face to face.” N.H. CONST. pt. I, art. 15. We hold that it did. We\nreverse the defendant’s second-degree assault conviction and remand.\nBecause we conclude with respect to the defendant’s conviction for first-degree\nassault that the error was harmless, we affirm that conviction.\nI",
+    "word_count": 5706,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-08T00:28:35.207595",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5003,7 +5003,7 @@
     "word_count": 2312,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:58.698792",
+    "parse_timestamp": "2026-12-08T00:28:35.713948",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5104,7 +5104,7 @@
     "word_count": 4799,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:03:59.910631",
+    "parse_timestamp": "2026-12-08T00:28:36.659722",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5194,7 +5194,7 @@
     "word_count": 3412,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-01T00:04:00.834787",
+    "parse_timestamp": "2026-12-08T00:28:37.373035",
     "parse_confidence": 0.8,
     "manual_override": false
   }

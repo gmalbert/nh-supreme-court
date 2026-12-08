@@ -1,7 +1,7 @@
 {
-  "refresh_timestamp": "2026-12-01T00:08:13Z",
-  "workflow_run_id": "46540493129",
-  "workflow_run_number": "38",
+  "refresh_timestamp": "2026-12-08T00:32:58Z",
+  "workflow_run_id": "47952115367",
+  "workflow_run_number": "39",
   "triggered_by": "schedule",
   "steps": {
     "scrape_opinions": "success",
@@ -28,7 +28,6 @@
     "data/processed/opinions_2025.json",
     "data/processed/opinions_2026.json",
     "data/processed/oral_arguments_enhanced_stats.json",
-    "data/processed/oral_arguments_speaker_stats.json",
     "data/processed/outcome_model.joblib",
     "data/processed/refresh_manifest.json",
     "data/processed/text/2016-0007.txt",
@@ -64,6 +63,7 @@
     "data/processed/text/2022-0212.txt",
     "data/processed/text/2022-0219.txt",
     "data/processed/text/2022-0222.txt",
+    "data/processed/text/2022-0238.txt",
     "data/processed/text/2022-0251.txt",
     "data/processed/text/2022-0276.txt",
     "data/processed/text/2022-0284.txt",
