@@ -172,7 +172,7 @@
     "word_count": 455,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:10.061521",
+    "parse_timestamp": "2026-12-15T08:23:49.089951",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -253,7 +253,172 @@
     "word_count": 388,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:10.128589",
+    "parse_timestamp": "2026-12-15T08:23:49.187761",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0503",
+    "source_file_key": "2022-0503",
+    "docket_numbers": [
+      "2022-0503"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Nicholas Nieuwkoop",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-12/20220503.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220503.pdf",
+    "date_argued": null,
+    "date_issued": "2023-12-28",
+    "days_to_decision": null,
+    "term_year": 2023,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": "Howard",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:2, I"
+    ],
+    "rsa_primary": "RSA 632-A:2, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1471,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:23:49.544951",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0584",
+    "source_file_key": "2022-0584",
+    "docket_numbers": [
+      "2022-0584"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Mary D. Pearce v. Robert Coviello & a.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/20220584.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220584.pdf",
+    "date_argued": null,
+    "date_issued": "2023-12-28",
+    "days_to_decision": null,
+    "term_year": 2023,
+    "lower_court": "Superior Court (Ignatius, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Ignatius",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "reversed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
+      "civil_procedure",
+      "property",
+      "contract"
+    ],
+    "rsa_citations": [
+      "RSA 479"
+    ],
+    "rsa_primary": "RSA 479",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 741,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:23:49.721452",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -344,172 +509,7 @@
     "word_count": 1403,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:10.706205",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0503",
-    "source_file_key": "2022-0503",
-    "docket_numbers": [
-      "2022-0503"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Nicholas Nieuwkoop",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-12/20220503.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220503.pdf",
-    "date_argued": null,
-    "date_issued": "2023-12-28",
-    "days_to_decision": null,
-    "term_year": 2023,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": "Howard",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:2, I"
-    ],
-    "rsa_primary": "RSA 632-A:2, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1471,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:10.967015",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0584",
-    "source_file_key": "2022-0584",
-    "docket_numbers": [
-      "2022-0584"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "Mary D. Pearce v. Robert Coviello & a.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/20220584.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220584.pdf",
-    "date_argued": null,
-    "date_issued": "2023-12-28",
-    "days_to_decision": null,
-    "term_year": 2023,
-    "lower_court": "Superior Court (Ignatius, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Ignatius",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "reversed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MacDonald, C.J., and Bassett, Hantz Marconi, and Donovan, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "family_law",
-      "civil_procedure",
-      "property",
-      "contract"
-    ],
-    "rsa_citations": [
-      "RSA 479"
-    ],
-    "rsa_primary": "RSA 479",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 741,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:11.103898",
+    "parse_timestamp": "2026-12-15T08:23:50.611820",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -602,7 +602,7 @@
     "word_count": 1144,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:11.270486",
+    "parse_timestamp": "2026-12-15T08:23:50.849437",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -691,7 +691,7 @@
     "word_count": 1333,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:11.526131",
+    "parse_timestamp": "2026-12-15T08:23:51.206214",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -775,7 +775,7 @@
     "word_count": 1356,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:11.773596",
+    "parse_timestamp": "2026-12-15T08:23:51.545827",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -855,7 +855,7 @@
     "word_count": 441,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:11.844038",
+    "parse_timestamp": "2026-12-15T08:23:51.646213",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -942,89 +942,7 @@
     "word_count": 1315,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:12.372060",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "20220104and20220107",
-    "source_file_key": "20220104and20220107",
-    "docket_numbers": [
-      "2022-0104",
-      "2022-0107"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "2022-0104 and 2022-0107, Roger Pratt & a. v. Agel Corman Realty, Inc. & a.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-12/20220104and20220107.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220104and20220107.pdf",
-    "date_argued": null,
-    "date_issued": "2023-12-13",
-    "days_to_decision": null,
-    "term_year": 2023,
-    "lower_court": "Superior Court (Leonard, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Leonard",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "statutory_interpretation",
-      "property",
-      "contract"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1403,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:12.874615",
+    "parse_timestamp": "2026-12-15T08:23:52.466112",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1110,7 +1028,7 @@
     "word_count": 1389,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.162271",
+    "parse_timestamp": "2026-12-15T08:23:52.857890",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1196,7 +1114,89 @@
     "word_count": 1400,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.424625",
+    "parse_timestamp": "2026-12-15T08:23:53.209967",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "20220104and20220107",
+    "source_file_key": "20220104and20220107",
+    "docket_numbers": [
+      "2022-0104",
+      "2022-0107"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "2022-0104 and 2022-0107, Roger Pratt & a. v. Agel Corman Realty, Inc. & a.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-12/20220104and20220107.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220104and20220107.pdf",
+    "date_argued": null,
+    "date_issued": "2023-12-13",
+    "days_to_decision": null,
+    "term_year": 2023,
+    "lower_court": "Superior Court (Leonard, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Leonard",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "statutory_interpretation",
+      "property",
+      "contract"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1403,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:23:53.977624",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1276,7 +1276,7 @@
     "word_count": 200,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.467261",
+    "parse_timestamp": "2026-12-15T08:23:54.039222",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1353,7 +1353,7 @@
     "word_count": 216,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.512741",
+    "parse_timestamp": "2026-12-15T08:23:54.104717",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1439,7 +1439,7 @@
     "word_count": 653,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.648737",
+    "parse_timestamp": "2026-12-15T08:23:54.281447",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1524,7 +1524,7 @@
     "word_count": 1100,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:13.832845",
+    "parse_timestamp": "2026-12-15T08:23:54.546807",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1609,7 +1609,7 @@
     "word_count": 1267,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.084294",
+    "parse_timestamp": "2026-12-15T08:23:54.889571",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1693,7 +1693,7 @@
     "word_count": 1517,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.312837",
+    "parse_timestamp": "2026-12-15T08:23:55.195071",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1777,7 +1777,7 @@
     "word_count": 1079,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.525171",
+    "parse_timestamp": "2026-12-15T08:23:55.482474",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1857,7 +1857,7 @@
     "word_count": 356,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.582386",
+    "parse_timestamp": "2026-12-15T08:23:55.563736",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1942,7 +1942,7 @@
     "word_count": 727,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.718853",
+    "parse_timestamp": "2026-12-15T08:23:55.741913",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2036,89 +2036,7 @@
     "word_count": 1180,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:14.945740",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0311",
-    "source_file_key": "2022-0311",
-    "docket_numbers": [
-      "2022-0311"
-    ],
-    "citation": null,
-    "citation_year": null,
-    "citation_seq": null,
-    "case_name": "State of New Hampshire v. Dana Anderson",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-11/20220311.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220311.pdf",
-    "date_argued": null,
-    "date_issued": "2023-11-15",
-    "days_to_decision": null,
-    "term_year": 2023,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": "Attorri",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": null,
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 0,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 5,
-    "vote_string": "Unavailable",
-    "is_unanimous": false,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "civil_procedure"
-    ],
-    "rsa_citations": [
-      "RSA 633:2"
-    ],
-    "rsa_primary": "RSA 633:2",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "",
-    "word_count": 1479,
-    "opinion_type": "case_order",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:15.203730",
+    "parse_timestamp": "2026-12-15T08:23:56.055223",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2204,7 +2122,171 @@
     "word_count": 1350,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:15.458697",
+    "parse_timestamp": "2026-12-15T08:23:56.406921",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0311",
+    "source_file_key": "2022-0311",
+    "docket_numbers": [
+      "2022-0311"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "State of New Hampshire v. Dana Anderson",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-11/20220311.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220311.pdf",
+    "date_argued": null,
+    "date_issued": "2023-11-15",
+    "days_to_decision": null,
+    "term_year": 2023,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": "Attorri",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "civil_procedure"
+    ],
+    "rsa_citations": [
+      "RSA 633:2"
+    ],
+    "rsa_primary": "RSA 633:2",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1479,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:23:56.752087",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0238",
+    "source_file_key": "2022-0238",
+    "docket_numbers": [
+      "2022-0238"
+    ],
+    "citation": null,
+    "citation_year": null,
+    "citation_seq": null,
+    "case_name": "Appeal of Town of Roxbury",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2023-11/20220238.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/orders/2023/20220238.pdf",
+    "date_argued": null,
+    "date_issued": "2023-11-14",
+    "days_to_decision": null,
+    "term_year": 2023,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": null,
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 0,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 5,
+    "vote_string": "Unavailable",
+    "is_unanimous": false,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "property",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 674:36, II"
+    ],
+    "rsa_primary": "RSA 674:36, II",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "",
+    "word_count": 1403,
+    "opinion_type": "case_order",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:23:57.103445",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2288,7 +2370,7 @@
     "word_count": 1261,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:15.669728",
+    "parse_timestamp": "2026-12-15T08:23:57.379552",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2376,7 +2458,7 @@
     "word_count": 1094,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:15.902947",
+    "parse_timestamp": "2026-12-15T08:23:57.681976",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2465,7 +2547,7 @@
     "word_count": 1197,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:16.069394",
+    "parse_timestamp": "2026-12-15T08:23:57.912464",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2548,7 +2630,7 @@
     "word_count": 1409,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:16.353353",
+    "parse_timestamp": "2026-12-15T08:23:58.287081",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2633,7 +2715,7 @@
     "word_count": 1474,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:16.884735",
+    "parse_timestamp": "2026-12-15T08:23:59.081204",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2716,7 +2798,7 @@
     "word_count": 1071,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:17.085208",
+    "parse_timestamp": "2026-12-15T08:23:59.337948",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2800,7 +2882,7 @@
     "word_count": 1357,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:17.336813",
+    "parse_timestamp": "2026-12-15T08:23:59.677354",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2890,7 +2972,7 @@
     "word_count": 1346,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:17.591148",
+    "parse_timestamp": "2026-12-15T08:24:00.026291",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2974,7 +3056,7 @@
     "word_count": 1351,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:17.881944",
+    "parse_timestamp": "2026-12-15T08:24:00.376942",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3065,7 +3147,7 @@
     "word_count": 1045,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:18.044415",
+    "parse_timestamp": "2026-12-15T08:24:00.645176",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3148,7 +3230,7 @@
     "word_count": 1450,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:18.322541",
+    "parse_timestamp": "2026-12-15T08:24:01.006992",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3234,7 +3316,7 @@
     "word_count": 1479,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:18.883532",
+    "parse_timestamp": "2026-12-15T08:24:01.865580",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3323,7 +3405,7 @@
     "word_count": 908,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.053361",
+    "parse_timestamp": "2026-12-15T08:24:02.088034",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3409,7 +3491,7 @@
     "word_count": 572,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.143769",
+    "parse_timestamp": "2026-12-15T08:24:02.217514",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3498,7 +3580,7 @@
     "word_count": 358,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.212713",
+    "parse_timestamp": "2026-12-15T08:24:02.316412",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3584,7 +3666,7 @@
     "word_count": 1400,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.490848",
+    "parse_timestamp": "2026-12-15T08:24:02.683089",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3671,7 +3753,7 @@
     "word_count": 333,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.546518",
+    "parse_timestamp": "2026-12-15T08:24:02.762120",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3756,7 +3838,7 @@
     "word_count": 1494,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:19.785227",
+    "parse_timestamp": "2026-12-15T08:24:03.077311",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3843,7 +3925,7 @@
     "word_count": 1393,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.025566",
+    "parse_timestamp": "2026-12-15T08:24:03.401849",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3931,7 +4013,7 @@
     "word_count": 306,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.079546",
+    "parse_timestamp": "2026-12-15T08:24:03.478632",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4018,7 +4100,7 @@
     "word_count": 1416,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.335756",
+    "parse_timestamp": "2026-12-15T08:24:03.825564",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4109,7 +4191,7 @@
     "word_count": 1324,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.600797",
+    "parse_timestamp": "2026-12-15T08:24:04.178500",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4194,7 +4276,7 @@
     "word_count": 696,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.742884",
+    "parse_timestamp": "2026-12-15T08:24:04.322834",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4277,7 +4359,7 @@
     "word_count": 448,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:20.821415",
+    "parse_timestamp": "2026-12-15T08:24:04.469470",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4358,7 +4440,7 @@
     "word_count": 1448,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.100185",
+    "parse_timestamp": "2026-12-15T08:24:04.849299",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4447,7 +4529,7 @@
     "word_count": 492,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.179889",
+    "parse_timestamp": "2026-12-15T08:24:04.960924",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4529,7 +4611,7 @@
     "word_count": 1453,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.445785",
+    "parse_timestamp": "2026-12-15T08:24:05.328326",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4618,7 +4700,7 @@
     "word_count": 791,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.576412",
+    "parse_timestamp": "2026-12-15T08:24:05.512805",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4698,7 +4780,7 @@
     "word_count": 1389,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.826822",
+    "parse_timestamp": "2026-12-15T08:24:05.845389",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4785,7 +4867,7 @@
     "word_count": 187,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:21.869141",
+    "parse_timestamp": "2026-12-15T08:24:05.905909",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4869,7 +4951,7 @@
     "word_count": 1405,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:22.107076",
+    "parse_timestamp": "2026-12-15T08:24:06.231636",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4959,7 +5041,7 @@
     "word_count": 1318,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:22.349218",
+    "parse_timestamp": "2026-12-15T08:24:06.559543",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5046,7 +5128,7 @@
     "word_count": 1393,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:22.621302",
+    "parse_timestamp": "2026-12-15T08:24:06.893754",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5130,7 +5212,7 @@
     "word_count": 1370,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:22.886603",
+    "parse_timestamp": "2026-12-15T08:24:07.275015",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5224,7 +5306,7 @@
     "word_count": 1448,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:23.147030",
+    "parse_timestamp": "2026-12-15T08:24:07.638575",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5318,7 +5400,7 @@
     "word_count": 1266,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:23.368875",
+    "parse_timestamp": "2026-12-15T08:24:07.936478",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5407,7 +5489,7 @@
     "word_count": 722,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:23.495366",
+    "parse_timestamp": "2026-12-15T08:24:08.116358",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5498,7 +5580,7 @@
     "word_count": 699,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:23.650993",
+    "parse_timestamp": "2026-12-15T08:24:08.330429",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5585,7 +5667,7 @@
     "word_count": 1300,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:23.877599",
+    "parse_timestamp": "2026-12-15T08:24:08.659779",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5683,7 +5765,7 @@
     "word_count": 1204,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:24.117602",
+    "parse_timestamp": "2026-12-15T08:24:09.006256",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5772,7 +5854,7 @@
     "word_count": 807,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:24.298433",
+    "parse_timestamp": "2026-12-15T08:24:09.260592",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5854,7 +5936,7 @@
     "word_count": 1331,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:24.546360",
+    "parse_timestamp": "2026-12-15T08:24:09.605484",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5933,7 +6015,7 @@
     "word_count": 760,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:24.667336",
+    "parse_timestamp": "2026-12-15T08:24:09.779791",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6022,7 +6104,7 @@
     "word_count": 523,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:24.763097",
+    "parse_timestamp": "2026-12-15T08:24:09.918856",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6110,7 +6192,7 @@
     "word_count": 1427,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:25.019101",
+    "parse_timestamp": "2026-12-15T08:24:10.262957",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6195,7 +6277,7 @@
     "word_count": 1429,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:25.255493",
+    "parse_timestamp": "2026-12-15T08:24:10.570335",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6277,7 +6359,7 @@
     "word_count": 1452,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:25.524841",
+    "parse_timestamp": "2026-12-15T08:24:10.930001",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6362,7 +6444,7 @@
     "word_count": 1267,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:25.990094",
+    "parse_timestamp": "2026-12-15T08:24:11.623343",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6455,7 +6537,7 @@
     "word_count": 1467,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:26.273679",
+    "parse_timestamp": "2026-12-15T08:24:12.003261",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6537,7 +6619,7 @@
     "word_count": 1427,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:26.558188",
+    "parse_timestamp": "2026-12-15T08:24:12.375669",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6620,7 +6702,7 @@
     "word_count": 1186,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:26.797956",
+    "parse_timestamp": "2026-12-15T08:24:12.694886",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6707,7 +6789,7 @@
     "word_count": 1296,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:27.012228",
+    "parse_timestamp": "2026-12-15T08:24:12.996481",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6798,7 +6880,7 @@
     "word_count": 836,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:27.197185",
+    "parse_timestamp": "2026-12-15T08:24:13.236036",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6895,7 +6977,7 @@
     "word_count": 1446,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:27.437845",
+    "parse_timestamp": "2026-12-15T08:24:13.538538",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6984,7 +7066,7 @@
     "word_count": 1508,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:27.741793",
+    "parse_timestamp": "2026-12-15T08:24:13.940454",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7069,7 +7151,7 @@
     "word_count": 1405,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:27.994869",
+    "parse_timestamp": "2026-12-15T08:24:14.279818",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7157,7 +7239,7 @@
     "word_count": 460,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:28.080615",
+    "parse_timestamp": "2026-12-15T08:24:14.398670",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7240,7 +7322,7 @@
     "word_count": 1275,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:28.353203",
+    "parse_timestamp": "2026-12-15T08:24:14.763003",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7337,7 +7419,7 @@
     "word_count": 649,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:28.455814",
+    "parse_timestamp": "2026-12-15T08:24:14.908394",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7425,7 +7507,7 @@
     "word_count": 479,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:28.581785",
+    "parse_timestamp": "2026-12-15T08:24:15.066018",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7508,7 +7590,7 @@
     "word_count": 1395,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:28.801238",
+    "parse_timestamp": "2026-12-15T08:24:15.367362",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7607,7 +7689,7 @@
     "word_count": 1134,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.045186",
+    "parse_timestamp": "2026-12-15T08:24:15.694613",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7704,7 +7786,7 @@
     "word_count": 1058,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.273471",
+    "parse_timestamp": "2026-12-15T08:24:16.007189",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7788,7 +7870,7 @@
     "word_count": 1335,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.528036",
+    "parse_timestamp": "2026-12-15T08:24:16.362301",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7881,7 +7963,7 @@
     "word_count": 804,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.667833",
+    "parse_timestamp": "2026-12-15T08:24:16.563101",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -7968,7 +8050,7 @@
     "word_count": 568,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.803645",
+    "parse_timestamp": "2026-12-15T08:24:16.739475",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8065,7 +8147,7 @@
     "word_count": 1303,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:29.990915",
+    "parse_timestamp": "2026-12-15T08:24:17.000218",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8160,7 +8242,7 @@
     "word_count": 691,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.136514",
+    "parse_timestamp": "2026-12-15T08:24:17.188362",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8249,7 +8331,7 @@
     "word_count": 352,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.195372",
+    "parse_timestamp": "2026-12-15T08:24:17.270226",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8339,7 +8421,7 @@
     "word_count": 358,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.264275",
+    "parse_timestamp": "2026-12-15T08:24:17.368130",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8424,7 +8506,7 @@
     "word_count": 1264,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.473319",
+    "parse_timestamp": "2026-12-15T08:24:17.635216",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8512,7 +8594,7 @@
     "word_count": 617,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.586463",
+    "parse_timestamp": "2026-12-15T08:24:17.797104",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8597,7 +8679,7 @@
     "word_count": 651,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.725979",
+    "parse_timestamp": "2026-12-15T08:24:17.976456",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8685,7 +8767,7 @@
     "word_count": 447,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.801564",
+    "parse_timestamp": "2026-12-15T08:24:18.080614",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8773,7 +8855,7 @@
     "word_count": 259,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:30.856559",
+    "parse_timestamp": "2026-12-15T08:24:18.157561",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8862,7 +8944,7 @@
     "word_count": 1432,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:31.101734",
+    "parse_timestamp": "2026-12-15T08:24:18.483374",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -8955,7 +9037,7 @@
     "word_count": 1381,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:31.357622",
+    "parse_timestamp": "2026-12-15T08:24:18.825915",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9048,7 +9130,7 @@
     "word_count": 1236,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:31.629782",
+    "parse_timestamp": "2026-12-15T08:24:19.174651",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9141,7 +9223,7 @@
     "word_count": 838,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:31.782906",
+    "parse_timestamp": "2026-12-15T08:24:19.391216",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9226,7 +9308,7 @@
     "word_count": 459,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:31.914643",
+    "parse_timestamp": "2026-12-15T08:24:19.543317",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9316,7 +9398,7 @@
     "word_count": 1327,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:32.168498",
+    "parse_timestamp": "2026-12-15T08:24:19.877179",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9397,7 +9479,7 @@
     "word_count": 1360,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:32.449178",
+    "parse_timestamp": "2026-12-15T08:24:20.217420",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9480,7 +9562,7 @@
     "word_count": 321,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:32.511112",
+    "parse_timestamp": "2026-12-15T08:24:20.357938",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9573,7 +9655,7 @@
     "word_count": 841,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:32.666807",
+    "parse_timestamp": "2026-12-15T08:24:20.575282",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9657,7 +9739,7 @@
     "word_count": 1351,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:32.926385",
+    "parse_timestamp": "2026-12-15T08:24:20.897748",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9755,7 +9837,7 @@
     "word_count": 1393,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:33.211551",
+    "parse_timestamp": "2026-12-15T08:24:21.270948",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9843,7 +9925,7 @@
     "word_count": 728,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:33.330285",
+    "parse_timestamp": "2026-12-15T08:24:21.441217",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -9932,7 +10014,7 @@
     "word_count": 1171,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:33.566339",
+    "parse_timestamp": "2026-12-15T08:24:21.723638",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10019,7 +10101,7 @@
     "word_count": 392,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:33.635452",
+    "parse_timestamp": "2026-12-15T08:24:21.820515",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10109,7 +10191,7 @@
     "word_count": 1338,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:33.906372",
+    "parse_timestamp": "2026-12-15T08:24:22.163778",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10204,7 +10286,7 @@
     "word_count": 1252,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.128593",
+    "parse_timestamp": "2026-12-15T08:24:22.439023",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10294,7 +10376,7 @@
     "word_count": 926,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.310991",
+    "parse_timestamp": "2026-12-15T08:24:22.669212",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10379,7 +10461,7 @@
     "word_count": 459,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.400154",
+    "parse_timestamp": "2026-12-15T08:24:22.790209",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10467,7 +10549,7 @@
     "word_count": 401,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.484627",
+    "parse_timestamp": "2026-12-15T08:24:22.907805",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10555,7 +10637,7 @@
     "word_count": 480,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.615874",
+    "parse_timestamp": "2026-12-15T08:24:23.067619",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10650,7 +10732,7 @@
     "word_count": 482,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.700544",
+    "parse_timestamp": "2026-12-15T08:24:23.184753",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10741,7 +10823,7 @@
     "word_count": 376,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:34.777527",
+    "parse_timestamp": "2026-12-15T08:24:23.290305",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10828,7 +10910,7 @@
     "word_count": 1311,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.019345",
+    "parse_timestamp": "2026-12-15T08:24:23.614537",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -10917,7 +10999,7 @@
     "word_count": 736,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.136057",
+    "parse_timestamp": "2026-12-15T08:24:23.774706",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11002,7 +11084,7 @@
     "word_count": 411,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.255231",
+    "parse_timestamp": "2026-12-15T08:24:23.922158",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11087,7 +11169,7 @@
     "word_count": 380,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.324381",
+    "parse_timestamp": "2026-12-15T08:24:24.020419",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11176,7 +11258,7 @@
     "word_count": 275,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.379155",
+    "parse_timestamp": "2026-12-15T08:24:24.097088",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11268,7 +11350,7 @@
     "word_count": 835,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.543194",
+    "parse_timestamp": "2026-12-15T08:24:24.309748",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11353,7 +11435,7 @@
     "word_count": 1314,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:35.788362",
+    "parse_timestamp": "2026-12-15T08:24:24.643034",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11438,7 +11520,7 @@
     "word_count": 1411,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.036314",
+    "parse_timestamp": "2026-12-15T08:24:24.981639",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11525,7 +11607,7 @@
     "word_count": 790,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.224231",
+    "parse_timestamp": "2026-12-15T08:24:25.224083",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11610,7 +11692,7 @@
     "word_count": 362,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.296682",
+    "parse_timestamp": "2026-12-15T08:24:25.324532",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11695,7 +11777,7 @@
     "word_count": 228,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.345596",
+    "parse_timestamp": "2026-12-15T08:24:25.396769",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11782,7 +11864,7 @@
     "word_count": 304,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.435820",
+    "parse_timestamp": "2026-12-15T08:24:25.508854",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11867,7 +11949,7 @@
     "word_count": 358,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.502285",
+    "parse_timestamp": "2026-12-15T08:24:25.603800",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -11955,7 +12037,7 @@
     "word_count": 494,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.584546",
+    "parse_timestamp": "2026-12-15T08:24:25.718159",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12046,7 +12128,7 @@
     "word_count": 866,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.751617",
+    "parse_timestamp": "2026-12-15T08:24:25.937843",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12135,7 +12217,7 @@
     "word_count": 580,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:36.843540",
+    "parse_timestamp": "2026-12-15T08:24:26.065449",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12232,7 +12314,7 @@
     "word_count": 1277,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.127893",
+    "parse_timestamp": "2026-12-15T08:24:26.447228",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12315,7 +12397,7 @@
     "word_count": 466,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.208492",
+    "parse_timestamp": "2026-12-15T08:24:26.561026",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12402,7 +12484,7 @@
     "word_count": 751,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.377612",
+    "parse_timestamp": "2026-12-15T08:24:26.780404",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12491,7 +12573,7 @@
     "word_count": 741,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.518369",
+    "parse_timestamp": "2026-12-15T08:24:26.973456",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12580,7 +12662,7 @@
     "word_count": 244,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.564319",
+    "parse_timestamp": "2026-12-15T08:24:27.038895",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12667,7 +12749,7 @@
     "word_count": 369,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.681901",
+    "parse_timestamp": "2026-12-15T08:24:27.186590",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12754,7 +12836,7 @@
     "word_count": 1324,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:37.905357",
+    "parse_timestamp": "2026-12-15T08:24:27.493366",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12837,7 +12919,7 @@
     "word_count": 285,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.005153",
+    "parse_timestamp": "2026-12-15T08:24:27.615942",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -12922,7 +13004,7 @@
     "word_count": 1294,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.228353",
+    "parse_timestamp": "2026-12-15T08:24:27.933248",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13007,7 +13089,7 @@
     "word_count": 218,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.309417",
+    "parse_timestamp": "2026-12-15T08:24:28.029808",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13099,7 +13181,7 @@
     "word_count": 1441,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.548194",
+    "parse_timestamp": "2026-12-15T08:24:28.365634",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13182,7 +13264,7 @@
     "word_count": 1405,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.827660",
+    "parse_timestamp": "2026-12-15T08:24:28.744010",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13265,7 +13347,7 @@
     "word_count": 410,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:38.933157",
+    "parse_timestamp": "2026-12-15T08:24:28.875707",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13360,7 +13442,7 @@
     "word_count": 1095,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:39.139121",
+    "parse_timestamp": "2026-12-15T08:24:29.160935",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13450,7 +13532,7 @@
     "word_count": 1207,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:39.349485",
+    "parse_timestamp": "2026-12-15T08:24:29.435624",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13533,7 +13615,7 @@
     "word_count": 205,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:39.389334",
+    "parse_timestamp": "2026-12-15T08:24:29.492200",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13624,7 +13706,7 @@
     "word_count": 1138,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:39.610116",
+    "parse_timestamp": "2026-12-15T08:24:29.790670",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13706,7 +13788,7 @@
     "word_count": 1441,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:39.864580",
+    "parse_timestamp": "2026-12-15T08:24:30.123093",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13792,7 +13874,7 @@
     "word_count": 1283,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.120797",
+    "parse_timestamp": "2026-12-15T08:24:30.462386",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13883,7 +13965,7 @@
     "word_count": 714,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.230477",
+    "parse_timestamp": "2026-12-15T08:24:30.615008",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -13974,7 +14056,7 @@
     "word_count": 746,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.355898",
+    "parse_timestamp": "2026-12-15T08:24:30.796237",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14060,7 +14142,7 @@
     "word_count": 353,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.471461",
+    "parse_timestamp": "2026-12-15T08:24:30.935472",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14145,7 +14227,7 @@
     "word_count": 162,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.507472",
+    "parse_timestamp": "2026-12-15T08:24:30.987146",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14235,7 +14317,7 @@
     "word_count": 1286,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.728013",
+    "parse_timestamp": "2026-12-15T08:24:31.275569",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14320,7 +14402,7 @@
     "word_count": 752,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.840144",
+    "parse_timestamp": "2026-12-15T08:24:31.431906",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14405,7 +14487,7 @@
     "word_count": 154,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.878324",
+    "parse_timestamp": "2026-12-15T08:24:31.487496",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14490,7 +14572,7 @@
     "word_count": 336,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:40.938069",
+    "parse_timestamp": "2026-12-15T08:24:31.568303",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14585,7 +14667,7 @@
     "word_count": 1167,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.177407",
+    "parse_timestamp": "2026-12-15T08:24:31.883151",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14670,7 +14752,7 @@
     "word_count": 184,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.217487",
+    "parse_timestamp": "2026-12-15T08:24:31.940027",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14762,7 +14844,7 @@
     "word_count": 1288,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.481409",
+    "parse_timestamp": "2026-12-15T08:24:32.296957",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14847,7 +14929,7 @@
     "word_count": 189,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.519326",
+    "parse_timestamp": "2026-12-15T08:24:32.352566",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -14930,7 +15012,7 @@
     "word_count": 212,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.560069",
+    "parse_timestamp": "2026-12-15T08:24:32.411028",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15013,7 +15095,7 @@
     "word_count": 204,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.642303",
+    "parse_timestamp": "2026-12-15T08:24:32.513342",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15096,7 +15178,7 @@
     "word_count": 1041,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.827396",
+    "parse_timestamp": "2026-12-15T08:24:32.771232",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -15182,7 +15264,7 @@
     "word_count": 428,
     "opinion_type": "case_order",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:29:41.906458",
+    "parse_timestamp": "2026-12-15T08:24:32.885446",
     "parse_confidence": 0.8,
     "manual_override": false
   }

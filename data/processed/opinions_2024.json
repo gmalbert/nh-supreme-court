@@ -101,7 +101,7 @@
     "word_count": 4018,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:14.204304",
+    "parse_timestamp": "2026-12-15T08:21:12.362039",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -194,100 +194,7 @@
     "word_count": 2313,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:14.693726",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0297",
-    "source_file_key": "2024068nadeau",
-    "docket_numbers": [
-      "2023-0297"
-    ],
-    "citation": "2024 N.H. 68",
-    "citation_year": 2024,
-    "citation_seq": 68,
-    "case_name": "In the Matter of Nadeau & Nadeau",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-12/2024068nadeau.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024068nadeau.pdf",
-    "date_argued": null,
-    "date_issued": "2024-12-19",
-    "days_to_decision": null,
-    "term_year": 2024,
-    "lower_court": "Circuit Court-Portsmouth Family Division",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Pendleton",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "countway",
-    "author_display": "Countway, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "family_law",
-      "statutory_interpretation",
-      "constitutional",
-      "property",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 458:16-a",
-      "RSA 458:16-a, I",
-      "RSA 458:16-a, II",
-      "RSA 457:3",
-      "RSA 457:36"
-    ],
-    "rsa_primary": "RSA 458:16-a",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The respondent, Justin Nadeau (husband), appeals the final decree\nentered by the Circuit Court (Pendleton, J.) in his divorce from the petitioner,\nMichelle Nadeau (wife). The husband’s parents, James P. Nadeau, Jr. and Gail\nNadeau (husband’s parents), co-appeal. The husband argues that the trial\ncourt erred in its division of the marital estate and when it denied his request\nfor alimony. In addition, both the husband and his parents argue that the trial\ncourt erred when it added the husband’s parents to the action as parties for\ndiscovery purposes only. We affirm.\nI. Facts",
-    "word_count": 4556,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:15.517302",
+    "parse_timestamp": "2026-12-15T08:21:13.060066",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -375,7 +282,7 @@
     "word_count": 1473,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:15.876326",
+    "parse_timestamp": "2026-12-15T08:21:13.521493",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -483,7 +390,100 @@
     "word_count": 5416,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:17.005272",
+    "parse_timestamp": "2026-12-15T08:21:15.121935",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0297",
+    "source_file_key": "2024068nadeau",
+    "docket_numbers": [
+      "2023-0297"
+    ],
+    "citation": "2024 N.H. 68",
+    "citation_year": 2024,
+    "citation_seq": 68,
+    "case_name": "In the Matter of Nadeau & Nadeau",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-12/2024068nadeau.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024068nadeau.pdf",
+    "date_argued": null,
+    "date_issued": "2024-12-19",
+    "days_to_decision": null,
+    "term_year": 2024,
+    "lower_court": "Circuit Court-Portsmouth Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Pendleton",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "countway",
+    "author_display": "Countway, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "family_law",
+      "statutory_interpretation",
+      "constitutional",
+      "property",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 458:16-a",
+      "RSA 458:16-a, I",
+      "RSA 458:16-a, II",
+      "RSA 457:3",
+      "RSA 457:36"
+    ],
+    "rsa_primary": "RSA 458:16-a",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The respondent, Justin Nadeau (husband), appeals the final decree\nentered by the Circuit Court (Pendleton, J.) in his divorce from the petitioner,\nMichelle Nadeau (wife). The husband’s parents, James P. Nadeau, Jr. and Gail\nNadeau (husband’s parents), co-appeal. The husband argues that the trial\ncourt erred in its division of the marital estate and when it denied his request\nfor alimony. In addition, both the husband and his parents argue that the trial\ncourt erred when it added the husband’s parents to the action as parties for\ndiscovery purposes only. We affirm.\nI. Facts",
+    "word_count": 4556,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:16.309840",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -567,7 +567,7 @@
     "word_count": 1893,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:17.422238",
+    "parse_timestamp": "2026-12-15T08:21:16.872155",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -653,7 +653,7 @@
     "word_count": 1752,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:17.764679",
+    "parse_timestamp": "2026-12-15T08:21:17.351592",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -745,7 +745,7 @@
     "word_count": 1850,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:18.199181",
+    "parse_timestamp": "2026-12-15T08:21:17.927296",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -837,7 +837,7 @@
     "word_count": 2130,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:18.570825",
+    "parse_timestamp": "2026-12-15T08:21:18.468484",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -933,103 +933,7 @@
     "word_count": 4388,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:19.375949",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0714",
-    "source_file_key": "2024060pelissier",
-    "docket_numbers": [
-      "2022-0714"
-    ],
-    "citation": "2024 N.H. 60",
-    "citation_year": 2024,
-    "citation_seq": 60,
-    "case_name": "Pelissier v. GEICO Gen. Ins. Co",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024060pelissier.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024060pelissier.pdf",
-    "date_argued": "2023-10-03",
-    "date_issued": "2024-10-25",
-    "days_to_decision": 388,
-    "term_year": 2024,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "remanded",
-    "author": "bassett",
-    "author_display": "Bassett, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "nadeau": {
-        "display_name": "Nadeau, C.J.",
-        "role": "specially_assigned",
-        "vote": "majority",
-        "note": "NADEAU, J., retired superior court chief justice, specially assigned under RSA 490:3, II, concurred"
-      }
-    },
-    "majority": 5,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "5-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "insurance",
-      "civil_procedure",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 508:4, I",
-      "RSA 264:15",
-      "RSA 491:8-a, III",
-      "RSA 491:8-a, II",
-      "RSA 490:3, II"
-    ],
-    "rsa_primary": "RSA 508:4, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The plaintiffs, Shane and Maura Pelissier, insured their automobile\nthrough the defendant, GEICO General Insurance Company. The plaintiffs\nfiled suit against the defendant seeking underinsured motorist benefits four\nand a half years after a motor vehicle accident with an underinsured driver.\nThe defendant moved for summary judgment on the ground that the plaintiffs’\nautomobile insurance policy contained a provision that required any lawsuit\nfiled by an insured against the defendant for damages caused by an\nunderinsured motorist be filed within three years of the date of the accident.\nThe Tri",
-    "word_count": 2687,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:19.950249",
+    "parse_timestamp": "2026-12-15T08:21:19.558863",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1129,7 +1033,103 @@
     "word_count": 3197,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:20.590649",
+    "parse_timestamp": "2026-12-15T08:21:20.431711",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0714",
+    "source_file_key": "2024060pelissier",
+    "docket_numbers": [
+      "2022-0714"
+    ],
+    "citation": "2024 N.H. 60",
+    "citation_year": 2024,
+    "citation_seq": 60,
+    "case_name": "Pelissier v. GEICO Gen. Ins. Co",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024060pelissier.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024060pelissier.pdf",
+    "date_argued": "2023-10-03",
+    "date_issued": "2024-10-25",
+    "days_to_decision": 388,
+    "term_year": 2024,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "remanded",
+    "author": "bassett",
+    "author_display": "Bassett, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and DONOVAN and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "nadeau": {
+        "display_name": "Nadeau, C.J.",
+        "role": "specially_assigned",
+        "vote": "majority",
+        "note": "NADEAU, J., retired superior court chief justice, specially assigned under RSA 490:3, II, concurred"
+      }
+    },
+    "majority": 5,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "5-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "insurance",
+      "civil_procedure",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 508:4, I",
+      "RSA 264:15",
+      "RSA 491:8-a, III",
+      "RSA 491:8-a, II",
+      "RSA 490:3, II"
+    ],
+    "rsa_primary": "RSA 508:4, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The plaintiffs, Shane and Maura Pelissier, insured their automobile\nthrough the defendant, GEICO General Insurance Company. The plaintiffs\nfiled suit against the defendant seeking underinsured motorist benefits four\nand a half years after a motor vehicle accident with an underinsured driver.\nThe defendant moved for summary judgment on the ground that the plaintiffs’\nautomobile insurance policy contained a provision that required any lawsuit\nfiled by an insured against the defendant for damages caused by an\nunderinsured motorist be filed within three years of the date of the accident.\nThe Tri",
+    "word_count": 2687,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:21.190090",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1215,7 +1215,181 @@
     "word_count": 1449,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:20.918863",
+    "parse_timestamp": "2026-12-15T08:21:21.627764",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0615",
+    "source_file_key": "2024058adams",
+    "docket_numbers": [
+      "2023-0615"
+    ],
+    "citation": "2024 N.H. 58",
+    "citation_year": 2024,
+    "citation_seq": 58,
+    "case_name": "Adams v. Moose Hill Orchards, LLC",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024058adams.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024058adams.pdf",
+    "date_argued": "2024-04-30",
+    "date_issued": "2024-10-11",
+    "days_to_decision": 164,
+    "term_year": 2024,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": "Ruoff",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "dismissed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "civil_procedure",
+      "statutory_interpretation",
+      "property",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 508:14, I",
+      "RSA 508:14"
+    ],
+    "rsa_primary": "RSA 508:14, I",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "Plaintiff Caroline Adams suffered an injury to her spinal cord while\nsledding on property owned by the defendant, Moose Hill Orchards, LLC d/b/a\nMack’s Apples (Moose Hill). Adams and her husband, Christopher Estrella,\nsued the defendant for negligence and loss of consortium. The plaintiffs appeal\nan order of the Superior Court (Ruoff, J.) granting the defendant’s motion to\ndismiss based on recreational use immunity under RSA 508:14, I (2010 &\nSupp. 2023). We affirm.\nI. Background",
+    "word_count": 1520,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:22.065408",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0562",
+    "source_file_key": "2024056wescott",
+    "docket_numbers": [
+      "2022-0562"
+    ],
+    "citation": "2024 N.H. 56",
+    "citation_year": 2024,
+    "citation_seq": 56,
+    "case_name": "Wescott v. Warden, N.H. State Prison",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024056wescott.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024056wescott.pdf",
+    "date_argued": null,
+    "date_issued": "2024-10-11",
+    "days_to_decision": null,
+    "term_year": 2024,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "countway",
+    "author_display": "Countway, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT and DONOVAN, JJ., concurred"
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., did not participate in the final vote."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT and DONOVAN, JJ., concurred"
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "administrative_law",
+      "family_law",
+      "civil_procedure",
+      "statutory_interpretation",
+      "constitutional",
+      "contract"
+    ],
+    "rsa_citations": [],
+    "rsa_primary": null,
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The plaintiff, Richard R. Wescott, appeals a decision of the Superior\nCourt (Kissinger, J.) dismissing his complaint for breach of contract against the\ndefendant, Warden, New Hampshire State Prison. The plaintiff’s complaint\nalleged that the defendant breached the terms of the Laaman Settlement\nAgreement (Agreement). The Agreement had resolved a federal class action\nlawsuit that sought to remedy conditions at the New Hampshire State Prison\nfor Men (prison). See generally Laaman v. Helgemoe, 437 F. Supp. 269 (D.N.H.\n1977); Laaman v. Warden, New Hampshire State Prison, 238 F.3d 14 (1st Cir.\n20",
+    "word_count": 3025,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:22.885307",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1305,181 +1479,7 @@
     "word_count": 3016,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:21.501001",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0615",
-    "source_file_key": "2024058adams",
-    "docket_numbers": [
-      "2023-0615"
-    ],
-    "citation": "2024 N.H. 58",
-    "citation_year": 2024,
-    "citation_seq": 58,
-    "case_name": "Adams v. Moose Hill Orchards, LLC",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024058adams.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024058adams.pdf",
-    "date_argued": "2024-04-30",
-    "date_issued": "2024-10-11",
-    "days_to_decision": 164,
-    "term_year": 2024,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": "Ruoff",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "dismissed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "civil_procedure",
-      "statutory_interpretation",
-      "property",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 508:14, I",
-      "RSA 508:14"
-    ],
-    "rsa_primary": "RSA 508:14, I",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "Plaintiff Caroline Adams suffered an injury to her spinal cord while\nsledding on property owned by the defendant, Moose Hill Orchards, LLC d/b/a\nMack’s Apples (Moose Hill). Adams and her husband, Christopher Estrella,\nsued the defendant for negligence and loss of consortium. The plaintiffs appeal\nan order of the Superior Court (Ruoff, J.) granting the defendant’s motion to\ndismiss based on recreational use immunity under RSA 508:14, I (2010 &\nSupp. 2023). We affirm.\nI. Background",
-    "word_count": 1520,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:21.844940",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0562",
-    "source_file_key": "2024056wescott",
-    "docket_numbers": [
-      "2022-0562"
-    ],
-    "citation": "2024 N.H. 56",
-    "citation_year": 2024,
-    "citation_seq": 56,
-    "case_name": "Wescott v. Warden, N.H. State Prison",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-10/2024056wescott.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024056wescott.pdf",
-    "date_argued": null,
-    "date_issued": "2024-10-11",
-    "days_to_decision": null,
-    "term_year": 2024,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "countway",
-    "author_display": "Countway, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT and DONOVAN, JJ., concurred"
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., did not participate in the final vote."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT and DONOVAN, JJ., concurred"
-      }
-    },
-    "majority": 3,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "3-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "administrative_law",
-      "family_law",
-      "civil_procedure",
-      "statutory_interpretation",
-      "constitutional",
-      "contract"
-    ],
-    "rsa_citations": [],
-    "rsa_primary": null,
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The plaintiff, Richard R. Wescott, appeals a decision of the Superior\nCourt (Kissinger, J.) dismissing his complaint for breach of contract against the\ndefendant, Warden, New Hampshire State Prison. The plaintiff’s complaint\nalleged that the defendant breached the terms of the Laaman Settlement\nAgreement (Agreement). The Agreement had resolved a federal class action\nlawsuit that sought to remedy conditions at the New Hampshire State Prison\nfor Men (prison). See generally Laaman v. Helgemoe, 437 F. Supp. 269 (D.N.H.\n1977); Laaman v. Warden, New Hampshire State Prison, 238 F.3d 14 (1st Cir.\n20",
-    "word_count": 3025,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:22.436495",
+    "parse_timestamp": "2026-12-15T08:21:23.698557",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1570,7 +1570,7 @@
     "word_count": 3923,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:23.242233",
+    "parse_timestamp": "2026-12-15T08:21:24.754905",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1667,7 +1667,7 @@
     "word_count": 3211,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:23.933758",
+    "parse_timestamp": "2026-12-15T08:21:25.713097",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1760,94 +1760,7 @@
     "word_count": 3451,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:24.570606",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0397",
-    "source_file_key": "2024052fortune",
-    "docket_numbers": [
-      "2022-0397"
-    ],
-    "citation": "2024 N.H. 52",
-    "citation_year": 2024,
-    "citation_seq": 52,
-    "case_name": "State v. Fortune",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-09/2024052fortune.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024052fortune.pdf",
-    "date_argued": "2024-05-29",
-    "date_issued": "2024-09-10",
-    "days_to_decision": 104,
-    "term_year": 2024,
-    "lower_court": "Superior Court (Honigberg, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Honigberg",
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "dismissed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "civil_procedure",
-      "statutory_interpretation"
-    ],
-    "rsa_citations": [
-      "RSA 318-B:2, I",
-      "RSA 318-B:26, IX",
-      "RSA 602:1",
-      "RSA 318"
-    ],
-    "rsa_primary": "RSA 318-B:2, I",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The defendant, John Fortune, appeals his conviction following a jury\ntrial in Superior Court (Honigberg, J.) of selling a controlled drug resulting in\ndeath, see RSA 318-B:2, I-a (2017); RSA 318-B:26, IX (2017 & Supp. 2023).\nOn appeal, the defendant argues that the trial court erred in: (1) refusing to\ndismiss the death resulting charge for improper venue; and (2) refusing to give\na requested lesser-included offense instruction. We reverse and remand.\nI. Background",
-    "word_count": 1237,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:24.858147",
+    "parse_timestamp": "2026-12-15T08:21:26.581927",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1941,7 +1854,94 @@
     "word_count": 2180,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:25.318975",
+    "parse_timestamp": "2026-12-15T08:21:27.212716",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0397",
+    "source_file_key": "2024052fortune",
+    "docket_numbers": [
+      "2022-0397"
+    ],
+    "citation": "2024 N.H. 52",
+    "citation_year": 2024,
+    "citation_seq": 52,
+    "case_name": "State v. Fortune",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-09/2024052fortune.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024052fortune.pdf",
+    "date_argued": "2024-05-29",
+    "date_issued": "2024-09-10",
+    "days_to_decision": 104,
+    "term_year": 2024,
+    "lower_court": "Superior Court (Honigberg, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Honigberg",
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "dismissed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "civil_procedure",
+      "statutory_interpretation"
+    ],
+    "rsa_citations": [
+      "RSA 318-B:2, I",
+      "RSA 318-B:26, IX",
+      "RSA 602:1",
+      "RSA 318"
+    ],
+    "rsa_primary": "RSA 318-B:2, I",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The defendant, John Fortune, appeals his conviction following a jury\ntrial in Superior Court (Honigberg, J.) of selling a controlled drug resulting in\ndeath, see RSA 318-B:2, I-a (2017); RSA 318-B:26, IX (2017 & Supp. 2023).\nOn appeal, the defendant argues that the trial court erred in: (1) refusing to\ndismiss the death resulting charge for improper venue; and (2) refusing to give\na requested lesser-included offense instruction. We reverse and remand.\nI. Background",
+    "word_count": 1237,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:27.588925",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2042,7 +2042,7 @@
     "word_count": 5035,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:26.255333",
+    "parse_timestamp": "2026-12-15T08:21:28.895485",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2131,7 +2131,7 @@
     "word_count": 6210,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:28.514212",
+    "parse_timestamp": "2026-12-15T08:21:32.342486",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2222,7 +2222,178 @@
     "word_count": 3322,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:29.195962",
+    "parse_timestamp": "2026-12-15T08:21:33.270922",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0523",
+    "source_file_key": "2024045c-m",
+    "docket_numbers": [
+      "2023-0523"
+    ],
+    "citation": "2024 N.H. 45",
+    "citation_year": 2024,
+    "citation_seq": 45,
+    "case_name": "2024 N.H. 45 In re C.M.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-08/2024045c-m.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024045c-m.pdf",
+    "date_argued": null,
+    "date_issued": "2024-08-29",
+    "days_to_decision": null,
+    "term_year": 2024,
+    "lower_court": "Circuit Court-Manchester Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Joseph",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "per_curiam",
+    "author_display": "Per Curiam",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "family_law",
+      "constitutional"
+    ],
+    "rsa_citations": [
+      "RSA 170-C:5, III",
+      "RSA 170-C:10",
+      "RSA 169-C:2, I",
+      "RSA 169-C"
+    ],
+    "rsa_primary": "RSA 170-C:5, III",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "The respondent, the mother of C.M., D.M., and S.M. (the children),\nappeals a final order of the Circuit Court (Joseph, J.), issued following a\nhearing, that terminated her parental rights over the children for failing to\ncorrect within twelve months conditions that led to findings of child neglect.\nSee RSA 170-C:5, III (2022). The respondent argues that: (1) she was denied\neffective assistance of counsel; (2) the petitioner, the New Hampshire Division\nfor Children, Youth and Families (DCYF), did not make reasonable efforts to\nreunify her with the children; and (3) termination of her parental",
+    "word_count": 2060,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:33.796427",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0244",
+    "source_file_key": "2024046voight",
+    "docket_numbers": [
+      "2022-0244"
+    ],
+    "citation": "2024 N.H. 46",
+    "citation_year": 2024,
+    "citation_seq": 46,
+    "case_name": "2024 N.H. 46 State v. Voight",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-08/2024046voight.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024046voight.pdf",
+    "date_argued": "2024-01-03",
+    "date_issued": "2024-08-29",
+    "days_to_decision": 239,
+    "term_year": 2024,
+    "lower_court": "Superior Court (Messer, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Messer",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "reversed",
+    "author": "bassett",
+    "author_display": "Bassett, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred"
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "family_law",
+      "constitutional",
+      "evidence",
+      "domestic_violence"
+    ],
+    "rsa_citations": [
+      "RSA 631:2-b, I"
+    ],
+    "rsa_primary": "RSA 631:2-b, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "The defendant, David Voight, appeals his convictions on three\ncounts of domestic violence simple assault, see RSA 631:2-b, I (2016), following\na jury trial in Superior Court (Messer, J.). The defendant argues that the trial\ncourt erred when, after granting his motion in limine to exclude excerpts of a\nvideo that the complainant captured on her cell phone and that depicted the\ncharged conduct, it admitted a detective’s testimony recounting the content of\nthe excluded video excerpts. Because we agree with the defendant that the\ntrial court’s ruling was erroneous and conclude that the error was",
+    "word_count": 3487,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:34.746691",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2312,178 +2483,7 @@
     "word_count": 2934,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:30.262220",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0523",
-    "source_file_key": "2024045c-m",
-    "docket_numbers": [
-      "2023-0523"
-    ],
-    "citation": "2024 N.H. 45",
-    "citation_year": 2024,
-    "citation_seq": 45,
-    "case_name": "2024 N.H. 45 In re C.M.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-08/2024045c-m.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024045c-m.pdf",
-    "date_argued": null,
-    "date_issued": "2024-08-29",
-    "days_to_decision": null,
-    "term_year": 2024,
-    "lower_court": "Circuit Court-Manchester Family Division",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Joseph",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "per_curiam",
-    "author_display": "Per Curiam",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT, DONOVAN, and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "family_law",
-      "constitutional"
-    ],
-    "rsa_citations": [
-      "RSA 170-C:5, III",
-      "RSA 170-C:10",
-      "RSA 169-C:2, I",
-      "RSA 169-C"
-    ],
-    "rsa_primary": "RSA 170-C:5, III",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "The respondent, the mother of C.M., D.M., and S.M. (the children),\nappeals a final order of the Circuit Court (Joseph, J.), issued following a\nhearing, that terminated her parental rights over the children for failing to\ncorrect within twelve months conditions that led to findings of child neglect.\nSee RSA 170-C:5, III (2022). The respondent argues that: (1) she was denied\neffective assistance of counsel; (2) the petitioner, the New Hampshire Division\nfor Children, Youth and Families (DCYF), did not make reasonable efforts to\nreunify her with the children; and (3) termination of her parental",
-    "word_count": 2060,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:30.678731",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0244",
-    "source_file_key": "2024046voight",
-    "docket_numbers": [
-      "2022-0244"
-    ],
-    "citation": "2024 N.H. 46",
-    "citation_year": 2024,
-    "citation_seq": 46,
-    "case_name": "2024 N.H. 46 State v. Voight",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-08/2024046voight.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024046voight.pdf",
-    "date_argued": "2024-01-03",
-    "date_issued": "2024-08-29",
-    "days_to_decision": 239,
-    "term_year": 2024,
-    "lower_court": "Superior Court (Messer, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Messer",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "reversed",
-    "author": "bassett",
-    "author_display": "Bassett, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred"
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but did not participate in the final vote."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      }
-    },
-    "majority": 3,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "3-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "family_law",
-      "constitutional",
-      "evidence",
-      "domestic_violence"
-    ],
-    "rsa_citations": [
-      "RSA 631:2-b, I"
-    ],
-    "rsa_primary": "RSA 631:2-b, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "The defendant, David Voight, appeals his convictions on three\ncounts of domestic violence simple assault, see RSA 631:2-b, I (2016), following\na jury trial in Superior Court (Messer, J.). The defendant argues that the trial\ncourt erred when, after granting his motion in limine to exclude excerpts of a\nvideo that the complainant captured on her cell phone and that depicted the\ncharged conduct, it admitted a detective’s testimony recounting the content of\nthe excluded video excerpts. Because we agree with the defendant that the\ntrial court’s ruling was erroneous and conclude that the error was",
-    "word_count": 3487,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:31.349378",
+    "parse_timestamp": "2026-12-15T08:21:36.416622",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2574,7 +2574,7 @@
     "word_count": 2257,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:31.819747",
+    "parse_timestamp": "2026-12-15T08:21:37.012206",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2668,7 +2668,7 @@
     "word_count": 4820,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:32.809185",
+    "parse_timestamp": "2026-12-15T08:21:38.410049",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2750,7 +2750,7 @@
     "word_count": 2735,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:33.352011",
+    "parse_timestamp": "2026-12-15T08:21:39.113337",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2844,7 +2844,7 @@
     "word_count": 2032,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:33.723781",
+    "parse_timestamp": "2026-12-15T08:21:39.639911",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2937,7 +2937,7 @@
     "word_count": 4300,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:34.549065",
+    "parse_timestamp": "2026-12-15T08:21:40.785806",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3025,7 +3025,7 @@
     "word_count": 1519,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:34.875940",
+    "parse_timestamp": "2026-12-15T08:21:41.219187",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3103,7 +3103,7 @@
     "word_count": 2626,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:35.390680",
+    "parse_timestamp": "2026-12-15T08:21:41.903720",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3198,7 +3198,7 @@
     "word_count": 1739,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:35.756158",
+    "parse_timestamp": "2026-12-15T08:21:42.432459",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3293,7 +3293,7 @@
     "word_count": 6656,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:37.059973",
+    "parse_timestamp": "2026-12-15T08:21:44.277518",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3390,7 +3390,7 @@
     "word_count": 2607,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:37.630191",
+    "parse_timestamp": "2026-12-15T08:21:45.044224",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3480,7 +3480,7 @@
     "word_count": 1830,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:37.989186",
+    "parse_timestamp": "2026-12-15T08:21:45.538587",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3571,7 +3571,7 @@
     "word_count": 4597,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:38.866997",
+    "parse_timestamp": "2026-12-15T08:21:46.776333",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3666,7 +3666,7 @@
     "word_count": 1053,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:39.302761",
+    "parse_timestamp": "2026-12-15T08:21:47.417298",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3770,7 +3770,7 @@
     "word_count": 4267,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:40.100362",
+    "parse_timestamp": "2026-12-15T08:21:48.479876",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3864,7 +3864,7 @@
     "word_count": 1630,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:40.466621",
+    "parse_timestamp": "2026-12-15T08:21:49.010632",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3948,7 +3948,7 @@
     "word_count": 2225,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:40.895260",
+    "parse_timestamp": "2026-12-15T08:21:49.620581",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4039,7 +4039,7 @@
     "word_count": 7930,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:42.564870",
+    "parse_timestamp": "2026-12-15T08:21:51.911519",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4125,7 +4125,268 @@
     "word_count": 1016,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:42.743532",
+    "parse_timestamp": "2026-12-15T08:21:52.294445",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0638",
+    "source_file_key": "2024026farrell",
+    "docket_numbers": [
+      "2022-0638"
+    ],
+    "citation": "2024 N.H. 26",
+    "citation_year": 2024,
+    "citation_seq": 26,
+    "case_name": "2024 N.H. 26 State v. Farrell",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024026farrell.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024026farrell.pdf",
+    "date_argued": "2024-03-28",
+    "date_issued": "2024-05-14",
+    "days_to_decision": 47,
+    "term_year": 2024,
+    "lower_court": "Superior Court (Ignatius, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Ignatius",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and"
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:2, II",
+      "RSA 632",
+      "RSA 632-A:3, III"
+    ],
+    "rsa_primary": "RSA 632-A:2, II",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "The defendant, Jacob M. Farrell, appeals his convictions following a\njury trial in Superior Court (Ignatius, J.) of aggravated felonious sexual assault\n(AFSA), see RSA 632-A:2, II (2016 & Supp. 2023), pattern AFSA, see RSA 632-\nA:2, III (2016 & Supp. 2023), and felonious sexual assault, see RSA 632-A:3, III\n(2016 & Supp. 2023). The sole issue on appeal is whether the trial court erred\nin denying the defendant’s request for a mistrial based on testimony from the\nvictim’s mother. Because we conclude that the testimony did not\nunambiguously convey to the jury that the defendant had committed an",
+    "word_count": 1982,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:52.834471",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0258",
+    "source_file_key": "2024024higgins",
+    "docket_numbers": [
+      "2023-0258"
+    ],
+    "citation": "2024 N.H. 24",
+    "citation_year": 2024,
+    "citation_seq": 24,
+    "case_name": "State v. Higgins",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024024higgins.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024024higgins.pdf",
+    "date_argued": "2024-02-13",
+    "date_issued": "2024-05-14",
+    "days_to_decision": 91,
+    "term_year": 2024,
+    "lower_court": "Superior Court (MacLeod, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "MacLeod",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "donovan",
+    "author_display": "Donovan, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and did not participate in further review of the case."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "family_law",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 649-A:3, I",
+      "RSA 649-A:3-a, I",
+      "RSA 626:2, II",
+      "RSA 649-A",
+      "RSA 318-B:26",
+      "RSA 649"
+    ],
+    "rsa_primary": "RSA 649-A:3, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The defendant, Roland Higgins, appeals his convictions, following a\nbench trial in the Superior Court (MacLeod, J.), on sixteen counts of\npossession and six counts of distribution of child sexual abuse images. See\nRSA 649-A:3, I(a) (2016); RSA 649-A:3-a, I(a) (2016). The defendant argues\nthat the trial court erred in finding the evidence sufficient to prove that he\nknowingly possessed and distributed the files specified in the indictments. We\nconclude that there was sufficient evidence to support the defendant’s\nconvictions beyond a reasonable doubt. Accordingly, we affirm.\nI. Facts",
+    "word_count": 5917,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:54.353795",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0736",
+    "source_file_key": "2024022collins",
+    "docket_numbers": [
+      "2022-0736"
+    ],
+    "citation": "2024 N.H. 22",
+    "citation_year": 2024,
+    "citation_seq": 22,
+    "case_name": "State v. Collins",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024022collins.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024022collins.pdf",
+    "date_argued": "2024-03-28",
+    "date_issued": "2024-05-14",
+    "days_to_decision": 47,
+    "term_year": 2024,
+    "lower_court": "Superior Court (English, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "English",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "donovan",
+    "author_display": "Donovan, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and did not participate in further review of the case."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "property"
+    ],
+    "rsa_citations": [
+      "RSA 631:4, I",
+      "RSA 625:11, V",
+      "RSA 651:6, I",
+      "RSA 644:2",
+      "RSA 627:4, I",
+      "RSA 627:9, IV",
+      "RSA 627:9, II"
+    ],
+    "rsa_primary": "RSA 631:4, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "Following a jury trial in Superior Court (English, J.), the defendant,\nTeagan David Collins, was convicted on two counts of criminal threatening: one\ncount alleging criminal threatening with a deadly weapon, see RSA 631:4, I(a)\n(2016); RSA 625:11, V (2016), and one count alleging criminal threatening\nagainst a law enforcement officer, see RSA 631:4, I(d) (2016); RSA 651:6, I(g)\n(Supp. 2023). He was also convicted of misdemeanor disorderly conduct. See\nRSA 644:2 (2016). On appeal, he challenges only his conviction for criminal\nthreatening with a deadly weapon, arguing that the trial court err",
+    "word_count": 1906,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:21:54.898867",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4221,7 +4482,7 @@
     "word_count": 1893,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:43.206618",
+    "parse_timestamp": "2026-12-15T08:21:55.422142",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4307,268 +4568,7 @@
     "word_count": 1222,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:43.461467",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0638",
-    "source_file_key": "2024026farrell",
-    "docket_numbers": [
-      "2022-0638"
-    ],
-    "citation": "2024 N.H. 26",
-    "citation_year": 2024,
-    "citation_seq": 26,
-    "case_name": "2024 N.H. 26 State v. Farrell",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024026farrell.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024026farrell.pdf",
-    "date_argued": "2024-03-28",
-    "date_issued": "2024-05-14",
-    "days_to_decision": 47,
-    "term_year": 2024,
-    "lower_court": "Superior Court (Ignatius, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Ignatius",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and"
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, DONOVAN, and COUNTWAY, JJ., concurred"
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:2, II",
-      "RSA 632",
-      "RSA 632-A:3, III"
-    ],
-    "rsa_primary": "RSA 632-A:2, II",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "The defendant, Jacob M. Farrell, appeals his convictions following a\njury trial in Superior Court (Ignatius, J.) of aggravated felonious sexual assault\n(AFSA), see RSA 632-A:2, II (2016 & Supp. 2023), pattern AFSA, see RSA 632-\nA:2, III (2016 & Supp. 2023), and felonious sexual assault, see RSA 632-A:3, III\n(2016 & Supp. 2023). The sole issue on appeal is whether the trial court erred\nin denying the defendant’s request for a mistrial based on testimony from the\nvictim’s mother. Because we conclude that the testimony did not\nunambiguously convey to the jury that the defendant had committed an",
-    "word_count": 1982,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:43.880677",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0258",
-    "source_file_key": "2024024higgins",
-    "docket_numbers": [
-      "2023-0258"
-    ],
-    "citation": "2024 N.H. 24",
-    "citation_year": 2024,
-    "citation_seq": 24,
-    "case_name": "State v. Higgins",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024024higgins.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024024higgins.pdf",
-    "date_argued": "2024-02-13",
-    "date_issued": "2024-05-14",
-    "days_to_decision": 91,
-    "term_year": 2024,
-    "lower_court": "Superior Court (MacLeod, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "MacLeod",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "donovan",
-    "author_display": "Donovan, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and did not participate in further review of the case."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "family_law",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 649-A:3, I",
-      "RSA 649-A:3-a, I",
-      "RSA 626:2, II",
-      "RSA 649-A",
-      "RSA 318-B:26",
-      "RSA 649"
-    ],
-    "rsa_primary": "RSA 649-A:3, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The defendant, Roland Higgins, appeals his convictions, following a\nbench trial in the Superior Court (MacLeod, J.), on sixteen counts of\npossession and six counts of distribution of child sexual abuse images. See\nRSA 649-A:3, I(a) (2016); RSA 649-A:3-a, I(a) (2016). The defendant argues\nthat the trial court erred in finding the evidence sufficient to prove that he\nknowingly possessed and distributed the files specified in the indictments. We\nconclude that there was sufficient evidence to support the defendant’s\nconvictions beyond a reasonable doubt. Accordingly, we affirm.\nI. Facts",
-    "word_count": 5917,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:45.005334",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0736",
-    "source_file_key": "2024022collins",
-    "docket_numbers": [
-      "2022-0736"
-    ],
-    "citation": "2024 N.H. 22",
-    "citation_year": 2024,
-    "citation_seq": 22,
-    "case_name": "State v. Collins",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-05/2024022collins.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024022collins.pdf",
-    "date_argued": "2024-03-28",
-    "date_issued": "2024-05-14",
-    "days_to_decision": 47,
-    "term_year": 2024,
-    "lower_court": "Superior Court (English, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "English",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "donovan",
-    "author_display": "Donovan, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": "HANTZ MARCONI, J., sat for oral argument but subsequently disqualified herself and did not participate in further review of the case."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred"
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "property"
-    ],
-    "rsa_citations": [
-      "RSA 631:4, I",
-      "RSA 625:11, V",
-      "RSA 651:6, I",
-      "RSA 644:2",
-      "RSA 627:4, I",
-      "RSA 627:9, IV",
-      "RSA 627:9, II"
-    ],
-    "rsa_primary": "RSA 631:4, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "Following a jury trial in Superior Court (English, J.), the defendant,\nTeagan David Collins, was convicted on two counts of criminal threatening: one\ncount alleging criminal threatening with a deadly weapon, see RSA 631:4, I(a)\n(2016); RSA 625:11, V (2016), and one count alleging criminal threatening\nagainst a law enforcement officer, see RSA 631:4, I(d) (2016); RSA 651:6, I(g)\n(Supp. 2023). He was also convicted of misdemeanor disorderly conduct. See\nRSA 644:2 (2016). On appeal, he challenges only his conviction for criminal\nthreatening with a deadly weapon, arguing that the trial court err",
-    "word_count": 1906,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:45.387918",
+    "parse_timestamp": "2026-12-15T08:21:55.776403",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4672,7 +4672,7 @@
     "word_count": 3827,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:46.083095",
+    "parse_timestamp": "2026-12-15T08:21:56.733440",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4752,7 +4752,7 @@
     "word_count": 2218,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:46.547891",
+    "parse_timestamp": "2026-12-15T08:21:57.354852",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4857,7 +4857,7 @@
     "word_count": 4364,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:47.371167",
+    "parse_timestamp": "2026-12-15T08:21:58.484995",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4947,7 +4947,7 @@
     "word_count": 1453,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:47.677834",
+    "parse_timestamp": "2026-12-15T08:21:58.895512",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5041,7 +5041,7 @@
     "word_count": 2665,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:48.194523",
+    "parse_timestamp": "2026-12-15T08:21:59.653059",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5138,92 +5138,7 @@
     "word_count": 4686,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:49.137612",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2022-0563",
-    "source_file_key": "2024015small",
-    "docket_numbers": [
-      "2022-0563"
-    ],
-    "citation": "2024 N.H. 15",
-    "citation_year": 2024,
-    "citation_seq": 15,
-    "case_name": "State v. Small",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-04/2024015small.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024015small.pdf",
-    "date_argued": "2023-11-29",
-    "date_issued": "2024-04-03",
-    "days_to_decision": 126,
-    "term_year": 2024,
-    "lower_court": "Superior Court (Will, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Will",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "civil_procedure"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:2, IV",
-      "RSA 632-A:2, III"
-    ],
-    "rsa_primary": "RSA 632-A:2, IV",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The defendant, Christopher A. Small, was convicted by a jury in the\nSuperior Court (Will, J.) on four charges: (1) aggravated felonious sexual\nassault (AFSA) by sexual intercourse with a minor, see RSA 632-A:2, IV (2016\n& Supp. 2023); (2) AFSA by digital penetration of a minor, see RSA 632-A:2, IV;\nand (3) two counts of pattern AFSA, see RSA 632-A:2, III (2016 & Supp. 2023).\nOn appeal, the defendant challenges one of the pattern AFSA convictions which\nalleged that he engaged in a pattern of sexual assault by purposely touching\nthe breasts of the victim, who was under the age of thirteen, mor",
-    "word_count": 1211,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:49.357132",
+    "parse_timestamp": "2026-12-15T08:22:00.936673",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5308,7 +5223,7 @@
     "word_count": 1468,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:49.676829",
+    "parse_timestamp": "2026-12-15T08:22:01.353861",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5402,7 +5317,92 @@
     "word_count": 5758,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:50.773201",
+    "parse_timestamp": "2026-12-15T08:22:02.893042",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2022-0563",
+    "source_file_key": "2024015small",
+    "docket_numbers": [
+      "2022-0563"
+    ],
+    "citation": "2024 N.H. 15",
+    "citation_year": 2024,
+    "citation_seq": 15,
+    "case_name": "State v. Small",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-04/2024015small.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024015small.pdf",
+    "date_argued": "2023-11-29",
+    "date_issued": "2024-04-03",
+    "days_to_decision": 126,
+    "term_year": 2024,
+    "lower_court": "Superior Court (Will, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Will",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "civil_procedure"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:2, IV",
+      "RSA 632-A:2, III"
+    ],
+    "rsa_primary": "RSA 632-A:2, IV",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The defendant, Christopher A. Small, was convicted by a jury in the\nSuperior Court (Will, J.) on four charges: (1) aggravated felonious sexual\nassault (AFSA) by sexual intercourse with a minor, see RSA 632-A:2, IV (2016\n& Supp. 2023); (2) AFSA by digital penetration of a minor, see RSA 632-A:2, IV;\nand (3) two counts of pattern AFSA, see RSA 632-A:2, III (2016 & Supp. 2023).\nOn appeal, the defendant challenges one of the pattern AFSA convictions which\nalleged that he engaged in a pattern of sexual assault by purposely touching\nthe breasts of the victim, who was under the age of thirteen, mor",
+    "word_count": 1211,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:22:03.211849",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5495,7 +5495,7 @@
     "word_count": 2938,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:51.391875",
+    "parse_timestamp": "2026-12-15T08:22:04.054024",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5589,7 +5589,7 @@
     "word_count": 3909,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:52.167334",
+    "parse_timestamp": "2026-12-15T08:22:05.100317",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5680,7 +5680,7 @@
     "word_count": 2081,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:52.655693",
+    "parse_timestamp": "2026-12-15T08:22:05.767530",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5769,7 +5769,7 @@
     "word_count": 2767,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:53.194031",
+    "parse_timestamp": "2026-12-15T08:22:06.503776",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5858,7 +5858,7 @@
     "word_count": 3221,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:53.821396",
+    "parse_timestamp": "2026-12-15T08:22:07.372991",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5946,7 +5946,7 @@
     "word_count": 4067,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:54.587961",
+    "parse_timestamp": "2026-12-15T08:22:08.396029",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6052,7 +6052,7 @@
     "word_count": 6488,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:55.892485",
+    "parse_timestamp": "2026-12-15T08:22:10.183093",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6140,96 +6140,7 @@
     "word_count": 2057,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:56.382817",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2021-0419",
-    "source_file_key": "2024004satas",
-    "docket_numbers": [
-      "2021-0419"
-    ],
-    "citation": "2024 N.H. 4",
-    "citation_year": 2024,
-    "citation_seq": 4,
-    "case_name": "In the Matter of Satas & Crabtree-Satas",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/2024004satas.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024004satas.pdf",
-    "date_argued": "2023-09-14",
-    "date_issued": "2024-01-24",
-    "days_to_decision": 132,
-    "term_year": 2024,
-    "lower_court": "Circuit Court-Plymouth Family Division",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Boyle",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "vacated",
-    "author": "hantz_marconi",
-    "author_display": "Hantz Marconi, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "insurance",
-      "family_law",
-      "statutory_interpretation",
-      "constitutional",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 461-A:6",
-      "RSA 461-A:6, V",
-      "RSA 461-A:13",
-      "RSA 546-A",
-      "RSA 461"
-    ],
-    "rsa_primary": "RSA 461-A:6",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [],
-    "summary_paragraph": "The respondent, Courtney Crabtree-Satas, brings this interlocutory\nappeal challenging orders of the Circuit Court (Boyle, J.) granting parenting\ntime with the respondent’s biological child to the petitioner, Alden Satas. We\nvacate and remand.",
-    "word_count": 1728,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:56.729312",
+    "parse_timestamp": "2026-12-15T08:22:10.834762",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6327,7 +6238,183 @@
     "word_count": 2097,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:57.103366",
+    "parse_timestamp": "2026-12-15T08:22:11.333641",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2021-0419",
+    "source_file_key": "2024004satas",
+    "docket_numbers": [
+      "2021-0419"
+    ],
+    "citation": "2024 N.H. 4",
+    "citation_year": 2024,
+    "citation_seq": 4,
+    "case_name": "In the Matter of Satas & Crabtree-Satas",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/2024004satas.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024004satas.pdf",
+    "date_argued": "2023-09-14",
+    "date_issued": "2024-01-24",
+    "days_to_decision": 132,
+    "term_year": 2024,
+    "lower_court": "Circuit Court-Plymouth Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Boyle",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "vacated",
+    "author": "hantz_marconi",
+    "author_display": "Hantz Marconi, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "insurance",
+      "family_law",
+      "statutory_interpretation",
+      "constitutional",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 461-A:6",
+      "RSA 461-A:6, V",
+      "RSA 461-A:13",
+      "RSA 546-A",
+      "RSA 461"
+    ],
+    "rsa_primary": "RSA 461-A:6",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [],
+    "summary_paragraph": "The respondent, Courtney Crabtree-Satas, brings this interlocutory\nappeal challenging orders of the Circuit Court (Boyle, J.) granting parenting\ntime with the respondent’s biological child to the petitioner, Alden Satas. We\nvacate and remand.",
+    "word_count": 1728,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:22:11.801236",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2021-0310",
+    "source_file_key": "2024002rouleau",
+    "docket_numbers": [
+      "2021-0310"
+    ],
+    "citation": "2024 N.H. 2",
+    "citation_year": 2024,
+    "citation_seq": 2,
+    "case_name": "State v. Rouleau",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/2024002rouleau.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024002rouleau.pdf",
+    "date_argued": "2023-09-14",
+    "date_issued": "2024-01-19",
+    "days_to_decision": 127,
+    "term_year": 2024,
+    "lower_court": "Superior Court (Howard, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Howard",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 632-A:1, I",
+      "RSA 632-A:2, I",
+      "RSA 629:1",
+      "RSA 632-A:3, III",
+      "RSA 632-A:4, I",
+      "RSA 632-A:6, I"
+    ],
+    "rsa_primary": "RSA 632-A:1, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [],
+    "summary_paragraph": "The defendant, Timmy J. Rouleau, appeals his convictions, following\na jury trial in Superior Court (Howard, J.), on two counts of pattern aggravated\nfelonious sexual assault (AFSA), see RSA 632-A:1, I-c (2016), one count of\nAFSA, see RSA 632-A:2, I(j)(1) (2016 & Supp. 2022), one count of attempted\nAFSA, see RSA 632-A:2, I(j)(1); RSA 629:1 (2016), two counts of felonious\nsexual assault, see RSA 632-A:3, III(a)(1) (2016 & Supp. 2022), and two counts\nof sexual assault, see RSA 632-A:4, I(b) (2016 & Supp. 2022). The charges\nallege that the defendant sexually assaulted the victim several times wh",
+    "word_count": 3834,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-15T08:22:12.813881",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -6419,94 +6506,7 @@
     "word_count": 1907,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:57.805573",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2021-0310",
-    "source_file_key": "2024002rouleau",
-    "docket_numbers": [
-      "2021-0310"
-    ],
-    "citation": "2024 N.H. 2",
-    "citation_year": 2024,
-    "citation_seq": 2,
-    "case_name": "State v. Rouleau",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-01/2024002rouleau.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2024/2024002rouleau.pdf",
-    "date_argued": "2023-09-14",
-    "date_issued": "2024-01-19",
-    "days_to_decision": 127,
-    "term_year": 2024,
-    "lower_court": "Superior Court (Howard, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Howard",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "BASSETT, HANTZ MARCONI, and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 632-A:1, I",
-      "RSA 632-A:2, I",
-      "RSA 629:1",
-      "RSA 632-A:3, III",
-      "RSA 632-A:4, I",
-      "RSA 632-A:6, I"
-    ],
-    "rsa_primary": "RSA 632-A:1, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [],
-    "summary_paragraph": "The defendant, Timmy J. Rouleau, appeals his convictions, following\na jury trial in Superior Court (Howard, J.), on two counts of pattern aggravated\nfelonious sexual assault (AFSA), see RSA 632-A:1, I-c (2016), one count of\nAFSA, see RSA 632-A:2, I(j)(1) (2016 & Supp. 2022), one count of attempted\nAFSA, see RSA 632-A:2, I(j)(1); RSA 629:1 (2016), two counts of felonious\nsexual assault, see RSA 632-A:3, III(a)(1) (2016 & Supp. 2022), and two counts\nof sexual assault, see RSA 632-A:4, I(b) (2016 & Supp. 2022). The charges\nallege that the defendant sexually assaulted the victim several times wh",
-    "word_count": 3834,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-08T00:27:58.545606",
+    "parse_timestamp": "2026-12-15T08:22:13.915107",
     "parse_confidence": 0.8,
     "manual_override": false
   }
