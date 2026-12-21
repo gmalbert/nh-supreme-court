@@ -97,7 +97,7 @@
     "word_count": 2541,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:14.556319",
+    "parse_timestamp": "2026-12-21T20:14:29.368865",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -195,7 +195,7 @@
     "word_count": 3704,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:15.485251",
+    "parse_timestamp": "2026-12-21T20:14:30.353748",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -289,7 +289,7 @@
     "word_count": 4300,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:16.615663",
+    "parse_timestamp": "2026-12-21T20:14:31.531839",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -388,7 +388,7 @@
     "word_count": 2015,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:17.102325",
+    "parse_timestamp": "2026-12-21T20:14:32.041458",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -482,7 +482,7 @@
     "word_count": 1731,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:17.636096",
+    "parse_timestamp": "2026-12-21T20:14:32.571701",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -582,7 +582,7 @@
     "word_count": 3351,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:18.539458",
+    "parse_timestamp": "2026-12-21T20:14:33.532098",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -686,7 +686,7 @@
     "word_count": 3300,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:19.378478",
+    "parse_timestamp": "2026-12-21T20:14:34.428981",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -790,7 +790,7 @@
     "word_count": 1684,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:19.851187",
+    "parse_timestamp": "2026-12-21T20:14:34.914934",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -898,7 +898,7 @@
     "word_count": 2254,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:20.476393",
+    "parse_timestamp": "2026-12-21T20:14:35.565470",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -993,7 +993,7 @@
     "word_count": 4052,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:21.701061",
+    "parse_timestamp": "2026-12-21T20:14:36.808191",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1089,7 +1089,7 @@
     "word_count": 3146,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:22.583904",
+    "parse_timestamp": "2026-12-21T20:14:37.703645",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1181,7 +1181,7 @@
     "word_count": 1411,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:22.973180",
+    "parse_timestamp": "2026-12-21T20:14:38.092741",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1262,7 +1262,95 @@
     "word_count": 6238,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:24.744129",
+    "parse_timestamp": "2026-12-21T20:14:39.914628",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0531",
+    "source_file_key": "2025041towerhill",
+    "docket_numbers": [
+      "2024-0531"
+    ],
+    "citation": "2025 N.H. 41",
+    "citation_year": 2025,
+    "citation_seq": 41,
+    "case_name": "Appeal of Tower Hill Tavern, LLC",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-09/2025041towerhill.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025041towerhill.pdf",
+    "date_argued": "2025-05-06",
+    "date_issued": "2025-09-12",
+    "days_to_decision": 129,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "reversed_and_remanded",
+    "author": "macdonald",
+    "author_display": "MacDonald, C.J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "DONOVAN and COUNTWAY, JJ., concurred."
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      }
+    },
+    "majority": 3,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "3-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "administrative_law",
+      "statutory_interpretation",
+      "contract",
+      "tort"
+    ],
+    "rsa_citations": [
+      "RSA 179:5, I",
+      "RSA 179:5",
+      "RSA 541:13"
+    ],
+    "rsa_primary": "RSA 179:5, I",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The petitioner, Tower Hill Tavern, LLC (Tower Hill), appeals an order\nof the New Hampshire Liquor Commission (commission) imposing a $5,000 fine\nand revoking Tower Hill’s liquor license based on overservice of a patron. The\nprincipal question before us is whether there was sufficient evidence that\nTower Hill “serve[d] an individual . . . who a reasonable and prudent person\nwould know is intoxicated.” RSA 179:5, I (2022). Because we determine that\nthe evidence was insufficient to establish a violation of the statute, we reverse\nand remand.\nI. Background",
+    "word_count": 1519,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:14:40.384974",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1357,95 +1445,7 @@
     "word_count": 2941,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:25.570907",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0531",
-    "source_file_key": "2025041towerhill",
-    "docket_numbers": [
-      "2024-0531"
-    ],
-    "citation": "2025 N.H. 41",
-    "citation_year": 2025,
-    "citation_seq": 41,
-    "case_name": "Appeal of Tower Hill Tavern, LLC",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-09/2025041towerhill.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025041towerhill.pdf",
-    "date_argued": "2025-05-06",
-    "date_issued": "2025-09-12",
-    "days_to_decision": 129,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "reversed_and_remanded",
-    "author": "macdonald",
-    "author_display": "MacDonald, C.J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "DONOVAN and COUNTWAY, JJ., concurred."
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      }
-    },
-    "majority": 3,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "3-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "administrative_law",
-      "statutory_interpretation",
-      "contract",
-      "tort"
-    ],
-    "rsa_citations": [
-      "RSA 179:5, I",
-      "RSA 179:5",
-      "RSA 541:13"
-    ],
-    "rsa_primary": "RSA 179:5, I",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The petitioner, Tower Hill Tavern, LLC (Tower Hill), appeals an order\nof the New Hampshire Liquor Commission (commission) imposing a $5,000 fine\nand revoking Tower Hill’s liquor license based on overservice of a patron. The\nprincipal question before us is whether there was sufficient evidence that\nTower Hill “serve[d] an individual . . . who a reasonable and prudent person\nwould know is intoxicated.” RSA 179:5, I (2022). Because we determine that\nthe evidence was insufficient to establish a violation of the statute, we reverse\nand remand.\nI. Background",
-    "word_count": 1519,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:26.002343",
+    "parse_timestamp": "2026-12-21T20:14:41.211685",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1539,7 +1539,7 @@
     "word_count": 4174,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:27.049761",
+    "parse_timestamp": "2026-12-21T20:14:42.286912",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1633,7 +1633,7 @@
     "word_count": 3011,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:27.899026",
+    "parse_timestamp": "2026-12-21T20:14:43.146824",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1745,7 +1745,7 @@
     "word_count": 4412,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:29.041129",
+    "parse_timestamp": "2026-12-21T20:14:44.305461",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1839,7 +1839,7 @@
     "word_count": 4141,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:30.122137",
+    "parse_timestamp": "2026-12-21T20:14:45.447583",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -1947,7 +1947,7 @@
     "word_count": 7018,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:31.966178",
+    "parse_timestamp": "2026-12-21T20:14:47.388234",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2036,7 +2036,7 @@
     "word_count": 3072,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:32.869446",
+    "parse_timestamp": "2026-12-21T20:14:48.339131",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2139,7 +2139,7 @@
     "word_count": 3065,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:33.706560",
+    "parse_timestamp": "2026-12-21T20:14:49.228002",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2231,7 +2231,7 @@
     "word_count": 5160,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:34.982425",
+    "parse_timestamp": "2026-12-21T20:14:50.554133",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2326,7 +2326,7 @@
     "word_count": 1972,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:35.579772",
+    "parse_timestamp": "2026-12-21T20:14:51.144828",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2417,7 +2417,7 @@
     "word_count": 2930,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:36.413069",
+    "parse_timestamp": "2026-12-21T20:14:52.003768",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2539,7 +2539,7 @@
     "word_count": 21819,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:41.689701",
+    "parse_timestamp": "2026-12-21T20:14:57.377845",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2631,7 +2631,7 @@
     "word_count": 2464,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:42.318331",
+    "parse_timestamp": "2026-12-21T20:14:58.343685",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2737,7 +2737,7 @@
     "word_count": 6304,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:44.130847",
+    "parse_timestamp": "2026-12-21T20:15:00.060114",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2842,7 +2842,7 @@
     "word_count": 3131,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:44.968861",
+    "parse_timestamp": "2026-12-21T20:15:00.929387",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -2929,102 +2929,7 @@
     "word_count": 1399,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:45.402191",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0051",
-    "source_file_key": "2025024legault",
-    "docket_numbers": [
-      "2024-0051"
-    ],
-    "citation": "2025 N.H. 24",
-    "citation_year": 2025,
-    "citation_seq": 24,
-    "case_name": "In the Matter of LeGault & LeGault",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-05/2025024legault.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025024legault.pdf",
-    "date_argued": "2025-03-06",
-    "date_issued": "2025-05-29",
-    "days_to_decision": 84,
-    "term_year": 2025,
-    "lower_court": "Circuit Court-Manchester Family Division",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": null,
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "vacated",
-    "author": "countway",
-    "author_display": "Countway, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "gould": {
-        "display_name": "Gould, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 2,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "family_law",
-      "property",
-      "employment",
-      "evidence",
-      "tax"
-    ],
-    "rsa_citations": [
-      "RSA 458:16-a, I",
-      "RSA 458:16-a",
-      "RSA 458:16-a, II"
-    ],
-    "rsa_primary": "RSA 458:16-a, I",
-    "involves_statutory_interpretation": false,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The respondent, Lisa LeGault (Wife), appeals a final divorce decree\nissued by the Circuit Court (Manchester, J). Wife challenges the court’s failure\nto award marital assets to her to offset a “premarital” portion of a defined\nbenefit pension plan in which the petitioner, Clayton LeGault, Jr. (Husband), is\nvested. We vacate and remand.",
-    "word_count": 2230,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:45.995355",
+    "parse_timestamp": "2026-12-21T20:15:01.377564",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3127,7 +3032,7 @@
     "word_count": 1934,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:46.498305",
+    "parse_timestamp": "2026-12-21T20:15:01.902577",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3228,7 +3133,102 @@
     "word_count": 2128,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:47.062327",
+    "parse_timestamp": "2026-12-21T20:15:02.463773",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0051",
+    "source_file_key": "2025024legault",
+    "docket_numbers": [
+      "2024-0051"
+    ],
+    "citation": "2025 N.H. 24",
+    "citation_year": 2025,
+    "citation_seq": 24,
+    "case_name": "In the Matter of LeGault & LeGault",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-05/2025024legault.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025024legault.pdf",
+    "date_argued": "2025-03-06",
+    "date_issued": "2025-05-29",
+    "days_to_decision": 84,
+    "term_year": 2025,
+    "lower_court": "Circuit Court-Manchester Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": null,
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "vacated",
+    "author": "countway",
+    "author_display": "Countway, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "gould": {
+        "display_name": "Gould, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 2,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
+      "property",
+      "employment",
+      "evidence",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 458:16-a, I",
+      "RSA 458:16-a",
+      "RSA 458:16-a, II"
+    ],
+    "rsa_primary": "RSA 458:16-a, I",
+    "involves_statutory_interpretation": false,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The respondent, Lisa LeGault (Wife), appeals a final divorce decree\nissued by the Circuit Court (Manchester, J). Wife challenges the court’s failure\nto award marital assets to her to offset a “premarital” portion of a defined\nbenefit pension plan in which the petitioner, Clayton LeGault, Jr. (Husband), is\nvested. We vacate and remand.",
+    "word_count": 2230,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:15:03.120919",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3334,7 +3334,7 @@
     "word_count": 3549,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:47.973999",
+    "parse_timestamp": "2026-12-21T20:15:04.082796",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3440,7 +3440,7 @@
     "word_count": 5296,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:49.440618",
+    "parse_timestamp": "2026-12-21T20:15:05.600558",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3520,7 +3520,7 @@
     "word_count": 3358,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:50.328795",
+    "parse_timestamp": "2026-12-21T20:15:06.518094",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3610,7 +3610,94 @@
     "word_count": 1501,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:50.778960",
+    "parse_timestamp": "2026-12-21T20:15:06.993964",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0054",
+    "source_file_key": "2025017bradley",
+    "docket_numbers": [
+      "2024-0054"
+    ],
+    "citation": "2025 N.H. 17",
+    "citation_year": 2025,
+    "citation_seq": 17,
+    "case_name": "State v. Bradley",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/2025017bradley.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025017bradley.pdf",
+    "date_argued": "2025-02-13",
+    "date_issued": "2025-04-16",
+    "days_to_decision": 62,
+    "term_year": 2025,
+    "lower_court": "Superior Court (Ignatius, J.)",
+    "lower_court_type": "superior_court",
+    "lower_court_judge": "Ignatius",
+    "case_type": "criminal",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "donovan",
+    "author_display": "Donovan, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "criminal",
+      "statutory_interpretation",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 641:6, I",
+      "RSA 626:8, III",
+      "RSA 641:5"
+    ],
+    "rsa_primary": "RSA 641:6, I",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "In this interlocutory appeal, the defendant, Deborah Ann Bradley,\nchallenges an order of the Superior Court (Ignatius, J.) denying her motion to\nexclude an audio recording of a conversation between her and her husband,\nKenneth Bradley. She argues that the trial court erred by concluding that New\nHampshire Rule of Evidence 504 does not bar the audio recording from being\nintroduced at trial. We conclude that the spousal privilege, N.H. R. Ev. 504,\nprecludes a spouse’s testimony about confidential marital communications,\nbut it does not mandate that the communications themselves be excluded.\nAc",
+    "word_count": 2218,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:15:07.665812",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3715,94 +3802,7 @@
     "word_count": 3044,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:51.615535",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2024-0054",
-    "source_file_key": "2025017bradley",
-    "docket_numbers": [
-      "2024-0054"
-    ],
-    "citation": "2025 N.H. 17",
-    "citation_year": 2025,
-    "citation_seq": 17,
-    "case_name": "State v. Bradley",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-04/2025017bradley.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025017bradley.pdf",
-    "date_argued": "2025-02-13",
-    "date_issued": "2025-04-16",
-    "days_to_decision": 62,
-    "term_year": 2025,
-    "lower_court": "Superior Court (Ignatius, J.)",
-    "lower_court_type": "superior_court",
-    "lower_court_judge": "Ignatius",
-    "case_type": "criminal",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "donovan",
-    "author_display": "Donovan, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "criminal",
-      "statutory_interpretation",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 641:6, I",
-      "RSA 626:8, III",
-      "RSA 641:5"
-    ],
-    "rsa_primary": "RSA 641:6, I",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "In this interlocutory appeal, the defendant, Deborah Ann Bradley,\nchallenges an order of the Superior Court (Ignatius, J.) denying her motion to\nexclude an audio recording of a conversation between her and her husband,\nKenneth Bradley. She argues that the trial court erred by concluding that New\nHampshire Rule of Evidence 504 does not bar the audio recording from being\nintroduced at trial. We conclude that the spousal privilege, N.H. R. Ev. 504,\nprecludes a spouse’s testimony about confidential marital communications,\nbut it does not mandate that the communications themselves be excluded.\nAc",
-    "word_count": 2218,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:52.267507",
+    "parse_timestamp": "2026-12-21T20:15:08.540235",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3891,7 +3891,7 @@
     "word_count": 2837,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:53.063321",
+    "parse_timestamp": "2026-12-21T20:15:09.364069",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -3976,7 +3976,7 @@
     "word_count": 2322,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:53.712405",
+    "parse_timestamp": "2026-12-21T20:15:10.036468",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4078,7 +4078,7 @@
     "word_count": 3700,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:54.584598",
+    "parse_timestamp": "2026-12-21T20:15:10.970963",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4167,7 +4167,7 @@
     "word_count": 3732,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:55.634432",
+    "parse_timestamp": "2026-12-21T20:15:12.038760",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4271,7 +4271,7 @@
     "word_count": 5426,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:57.085837",
+    "parse_timestamp": "2026-12-21T20:15:13.525696",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4369,7 +4369,7 @@
     "word_count": 2886,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:57.931454",
+    "parse_timestamp": "2026-12-21T20:15:14.391582",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4457,99 +4457,7 @@
     "word_count": 1303,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:58.250892",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0678",
-    "source_file_key": "2025008penichet",
-    "docket_numbers": [
-      "2023-0678"
-    ],
-    "citation": "2025 N.H. 8",
-    "citation_year": 2025,
-    "citation_seq": 8,
-    "case_name": "In the Matter of Penichet and Corroon",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/2025008penichet.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025008penichet.pdf",
-    "date_argued": "2024-09-10",
-    "date_issued": "2025-02-07",
-    "days_to_decision": 150,
-    "term_year": 2025,
-    "lower_court": "Circuit Court-Hampton Family Division",
-    "lower_court_type": "circuit_court",
-    "lower_court_judge": "Pendleton",
-    "case_type": "family/domestic",
-    "appeal_type": "standard",
-    "outcome": "affirmed",
-    "author": "countway",
-    "author_display": "Countway, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "family_law",
-      "statutory_interpretation",
-      "constitutional",
-      "property",
-      "evidence"
-    ],
-    "rsa_citations": [
-      "RSA 546-B",
-      "RSA 546-B:56",
-      "RSA 546-B:41, III",
-      "RSA 546-B:45, I",
-      "RSA 546-B:3",
-      "RSA 546-B:3, I"
-    ],
-    "rsa_primary": "RSA 546-B",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The petitioner, Maria Cristina Jarero Penichet (mother), appeals orders\nof the Circuit Court (Pendleton, J.) granting the motion of the respondent,\nKenneth Corroon (father), to deny registration of a foreign child support order\npursuant to the Uniform Interstate Family Support Act (UIFSA), see RSA ch. 546-\nB (2021), after concluding that a Mexico court did not have personal jurisdiction\nover the father, and denying the mother’s request to reopen the record. We\naffirm.\nI. Background",
-    "word_count": 3648,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:22:59.437399",
+    "parse_timestamp": "2026-12-21T20:15:14.769321",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4641,7 +4549,7 @@
     "word_count": 3341,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:00.244935",
+    "parse_timestamp": "2026-12-21T20:15:15.578591",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4727,7 +4635,191 @@
     "word_count": 2311,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:00.938302",
+    "parse_timestamp": "2026-12-21T20:15:16.255996",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0678",
+    "source_file_key": "2025008penichet",
+    "docket_numbers": [
+      "2023-0678"
+    ],
+    "citation": "2025 N.H. 8",
+    "citation_year": 2025,
+    "citation_seq": 8,
+    "case_name": "In the Matter of Penichet and Corroon",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-02/2025008penichet.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025008penichet.pdf",
+    "date_argued": "2024-09-10",
+    "date_issued": "2025-02-07",
+    "days_to_decision": 150,
+    "term_year": 2025,
+    "lower_court": "Circuit Court-Hampton Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Pendleton",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "countway",
+    "author_display": "Countway, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and DONOVAN, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "family_law",
+      "statutory_interpretation",
+      "constitutional",
+      "property",
+      "evidence"
+    ],
+    "rsa_citations": [
+      "RSA 546-B",
+      "RSA 546-B:56",
+      "RSA 546-B:41, III",
+      "RSA 546-B:45, I",
+      "RSA 546-B:3",
+      "RSA 546-B:3, I"
+    ],
+    "rsa_primary": "RSA 546-B",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The petitioner, Maria Cristina Jarero Penichet (mother), appeals orders\nof the Circuit Court (Pendleton, J.) granting the motion of the respondent,\nKenneth Corroon (father), to deny registration of a foreign child support order\npursuant to the Uniform Interstate Family Support Act (UIFSA), see RSA ch. 546-\nB (2021), after concluding that a Mexico court did not have personal jurisdiction\nover the father, and denying the mother’s request to reopen the record. We\naffirm.\nI. Background",
+    "word_count": 3648,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:15:17.444833",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2024-0092",
+    "source_file_key": "2025004-m-t",
+    "docket_numbers": [
+      "2024-0092"
+    ],
+    "citation": "2025 N.H. 4",
+    "citation_year": 2025,
+    "citation_seq": 4,
+    "case_name": "In re M.T.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-01/2025004-m-t.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025004-m-t.pdf",
+    "date_argued": "2024-10-10",
+    "date_issued": "2025-01-22",
+    "days_to_decision": 104,
+    "term_year": 2025,
+    "lower_court": "Circuit Court-Franklin Family Division",
+    "lower_court_type": "circuit_court",
+    "lower_court_judge": "Mace",
+    "case_type": "family/domestic",
+    "appeal_type": "standard",
+    "outcome": "affirmed",
+    "author": "donovan",
+    "author_display": "Donovan, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "medicaid",
+      "family_law",
+      "statutory_interpretation",
+      "property",
+      "contract",
+      "tax"
+    ],
+    "rsa_citations": [
+      "RSA 169-B:18",
+      "RSA 169-B:19, I",
+      "RSA 169-B:19",
+      "RSA 169",
+      "RSA 169-B:14, I"
+    ],
+    "rsa_primary": "RSA 169-B:18",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The juvenile, M.T., appeals orders of the Circuit Court (Mace, J.)\ncommitting him to the Sununu Youth Services Center (SYSC) for the remainder\nof his minority. He contends that the decision was erroneous because: (1) the\ncourt should not have considered the lack of available placements when it\ncommitted him to SYSC; and (2) his right to counsel was violated because he\ndid not have counsel present for a Comprehensive Assessment for Treatment\n(CAT) interview. We conclude that the trial court sustainably exercised its\ndiscretion in placing M.T. at SYSC and that M.T. waived his argument\nregardin",
+    "word_count": 2468,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:15:18.205994",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -4819,99 +4911,7 @@
     "word_count": 5706,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:02.365326",
-    "parse_confidence": 0.8,
-    "manual_override": false
-  },
-  {
-    "case_number": "2023-0329",
-    "source_file_key": "2025002brown",
-    "docket_numbers": [
-      "2023-0329"
-    ],
-    "citation": "2025 N.H. 2",
-    "citation_year": 2025,
-    "citation_seq": 2,
-    "case_name": "Brown v. Grafton Cnty. Dep’t of Corr.",
-    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-01/2025002brown.pdf",
-    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025002brown.pdf",
-    "date_argued": "2024-11-07",
-    "date_issued": "2025-01-10",
-    "days_to_decision": 64,
-    "term_year": 2025,
-    "lower_court": null,
-    "lower_court_type": null,
-    "lower_court_judge": null,
-    "case_type": "civil",
-    "appeal_type": "standard",
-    "outcome": "vacated",
-    "author": "donovan",
-    "author_display": "Donovan, J.",
-    "votes": {
-      "macdonald": {
-        "display_name": "MacDonald, C.J.",
-        "role": "chief_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      },
-      "donovan": {
-        "display_name": "Donovan, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": null
-      },
-      "hantz_marconi": {
-        "display_name": "Hantz Marconi, J.",
-        "role": "associate_justice",
-        "vote": "not_participating",
-        "note": null
-      },
-      "countway": {
-        "display_name": "Countway, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      },
-      "bassett": {
-        "display_name": "Bassett, J.",
-        "role": "associate_justice",
-        "vote": "majority",
-        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
-      }
-    },
-    "majority": 4,
-    "dissent": 0,
-    "concur_separate": 0,
-    "not_participating": 1,
-    "vote_string": "4-0",
-    "is_unanimous": true,
-    "has_dissent": false,
-    "has_separate_concurrence": false,
-    "topics": [
-      "administrative_law",
-      "civil_procedure",
-      "statutory_interpretation",
-      "constitutional"
-    ],
-    "rsa_citations": [
-      "RSA 91-A",
-      "RSA 91-A:4",
-      "RSA 91-A:5, IV",
-      "RSA 91-A:4, I",
-      "RSA 91-A:5",
-      "RSA 91",
-      "RSA 91-A:8"
-    ],
-    "rsa_primary": "RSA 91-A",
-    "involves_statutory_interpretation": true,
-    "standard_of_review": [
-      "de_novo"
-    ],
-    "summary_paragraph": "The plaintiff, Joseph A. Brown, appeals an order of the Superior\nCourt (Bornstein, J.) granting judgment in favor of the defendant, the Grafton\nCounty Department of Corrections, in the plaintiff’s action seeking declaratory\njudgment and injunctive relief pursuant to RSA chapter 91-A (2023 & Supp.\n2023), New Hampshire’s Right-to-Know Law, to compel disclosure of\nvideo footage from the Grafton County House of Corrections depicting meal\npreparations and mealtime, among other things. We vacate and remand.1\nI. Facts",
-    "word_count": 2312,
-    "opinion_type": "opinion",
-    "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:03.052036",
+    "parse_timestamp": "2026-12-21T20:15:19.673694",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5012,7 +5012,99 @@
     "word_count": 4799,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:04.254352",
+    "parse_timestamp": "2026-12-21T20:15:21.000831",
+    "parse_confidence": 0.8,
+    "manual_override": false
+  },
+  {
+    "case_number": "2023-0329",
+    "source_file_key": "2025002brown",
+    "docket_numbers": [
+      "2023-0329"
+    ],
+    "citation": "2025 N.H. 2",
+    "citation_year": 2025,
+    "citation_seq": 2,
+    "case_name": "Brown v. Grafton Cnty. Dep’t of Corr.",
+    "pdf_url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2025-01/2025002brown.pdf",
+    "pdf_local_path": "/home/runner/work/nh-supreme-court/nh-supreme-court/data/raw/pdfs/2025/2025002brown.pdf",
+    "date_argued": "2024-11-07",
+    "date_issued": "2025-01-10",
+    "days_to_decision": 64,
+    "term_year": 2025,
+    "lower_court": null,
+    "lower_court_type": null,
+    "lower_court_judge": null,
+    "case_type": "civil",
+    "appeal_type": "standard",
+    "outcome": "vacated",
+    "author": "donovan",
+    "author_display": "Donovan, J.",
+    "votes": {
+      "macdonald": {
+        "display_name": "MacDonald, C.J.",
+        "role": "chief_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "donovan": {
+        "display_name": "Donovan, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": null
+      },
+      "hantz_marconi": {
+        "display_name": "Hantz Marconi, J.",
+        "role": "associate_justice",
+        "vote": "not_participating",
+        "note": null
+      },
+      "countway": {
+        "display_name": "Countway, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      },
+      "bassett": {
+        "display_name": "Bassett, J.",
+        "role": "associate_justice",
+        "vote": "majority",
+        "note": "MACDONALD, C.J., and BASSETT and COUNTWAY, JJ., concurred."
+      }
+    },
+    "majority": 4,
+    "dissent": 0,
+    "concur_separate": 0,
+    "not_participating": 1,
+    "vote_string": "4-0",
+    "is_unanimous": true,
+    "has_dissent": false,
+    "has_separate_concurrence": false,
+    "topics": [
+      "administrative_law",
+      "civil_procedure",
+      "statutory_interpretation",
+      "constitutional"
+    ],
+    "rsa_citations": [
+      "RSA 91-A",
+      "RSA 91-A:4",
+      "RSA 91-A:5, IV",
+      "RSA 91-A:4, I",
+      "RSA 91-A:5",
+      "RSA 91",
+      "RSA 91-A:8"
+    ],
+    "rsa_primary": "RSA 91-A",
+    "involves_statutory_interpretation": true,
+    "standard_of_review": [
+      "de_novo"
+    ],
+    "summary_paragraph": "The plaintiff, Joseph A. Brown, appeals an order of the Superior\nCourt (Bornstein, J.) granting judgment in favor of the defendant, the Grafton\nCounty Department of Corrections, in the plaintiff’s action seeking declaratory\njudgment and injunctive relief pursuant to RSA chapter 91-A (2023 & Supp.\n2023), New Hampshire’s Right-to-Know Law, to compel disclosure of\nvideo footage from the Grafton County House of Corrections depicting meal\npreparations and mealtime, among other things. We vacate and remand.1\nI. Facts",
+    "word_count": 2312,
+    "opinion_type": "opinion",
+    "parse_version": "1.0.0",
+    "parse_timestamp": "2026-12-21T20:15:21.690861",
     "parse_confidence": 0.8,
     "manual_override": false
   },
@@ -5102,7 +5194,7 @@
     "word_count": 3412,
     "opinion_type": "opinion",
     "parse_version": "1.0.0",
-    "parse_timestamp": "2026-12-15T08:23:05.174484",
+    "parse_timestamp": "2026-12-21T20:15:22.596328",
     "parse_confidence": 0.8,
     "manual_override": false
   }
